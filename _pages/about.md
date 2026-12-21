@@ -38,3 +38,5 @@ Mi investigación aplica machine learning a la educación y al sector piscícola
 - Deep learning, NLP y modelos de lenguaje (LLM) para tutoría adaptativa.
 - Modelos híbridos y de ensamble para el análisis de barreras en personas con discapacidad.
 - Inteligencia artificial y ética en algoritmia aplicada.
+
+**Contacto:** {% al_email_protect_link "jaquimbayoc7@gmail.com" %} (haz clic para copiar el correo).

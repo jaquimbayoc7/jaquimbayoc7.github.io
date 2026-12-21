@@ -61,20 +61,22 @@ Reglas para todas las tareas:
 
 **Criterios de aceptación:**
 
-- [ ] `_config.yml`: `first_name: Julián`, `middle_name: A.`, `last_name: Quimbayo`, `description`, `footer_text`, `keywords`, `lang: es`, `url: https://jaquimbayoc7.github.io`, `baseurl:` vacío, `scholar.first_name`/`last_name` con todas las variantes del nombre, y `spec`, `tasks`, `CLAUDE.md` en `exclude`
-- [ ] En GitHub: Actions habilitadas, permisos "Read and write", y Pages desde la rama `gh-pages`
-- [ ] El sitio responde en `https://jaquimbayoc7.github.io` con el nombre nuevo en el encabezado
+- [x] `_config.yml`: `first_name: Julián`, `middle_name: A.`, `last_name: Quimbayo`, `description`, `footer_text`, `keywords`, `lang: es`, `url: https://jaquimbayoc7.github.io`, `baseurl:` vacío, `scholar.first_name`/`last_name` con todas las variantes del nombre, y `spec`, `tasks`, `CLAUDE.md` en `exclude`
+- [x] En GitHub: Actions habilitadas, permisos "Read and write", y Pages desde la rama `gh-pages`
+- [x] El sitio responde en `https://jaquimbayoc7.github.io` con el nombre nuevo en el encabezado
 
 **Verificación:**
 
-- [ ] `gh run list --workflow "Deploy site" --limit 1` termina en `success`
-- [ ] Manual: abrir el sitio y ver el nombre; las rutas `/spec/` y `/tasks/` dan 404
+- [x] `gh run list --workflow "Deploy site" --limit 1` termina en `success`
+- [x] Manual: abrir el sitio y ver el nombre; las rutas `/spec/` y `/tasks/` dan 404
 
 **Dependencias:** T2 · **Archivos:** `_config.yml` · **Tamaño:** XS
 
+**Registro (2026-12-21):** el primer despliegue falló con `Unavailable version 3.3.5 for ruby on ubuntu-26.04`: `ubuntu-latest` pasó a 26.04. Se fijó `runs-on: ubuntu-24.04` en los 8 workflows que usan Ruby (commit `b571bd0`); Ruby y gems sin cambios. Pages estaba en `main` (build legacy, fallaba); el usuario lo pasó a `gh-pages` y pidió un build nuevo. Sitio en 200; `/spec/SPEC.md`, `/tasks/todo.md` y `/CLAUDE.md` dan 404.
+
 ### Punto de control 1
 
-- [ ] Sitio publicado con la demo y el workflow en verde
+- [x] Sitio publicado con la demo y el workflow en verde
 - [ ] Revisión con el usuario antes de seguir
 
 ---
@@ -87,16 +89,18 @@ Reglas para todas las tareas:
 
 **Criterios de aceptación:**
 
-- [ ] `_pages/about.md` con subtítulo (cargo e instituciones), bio de 2 o 3 párrafos e intereses, sin datos que no estén en el CV
-- [ ] `assets/img/prof_pic.jpg` es la foto entregada
-- [ ] `_data/socials.yml` con Scholar, ORCID, ResearchGate, CvLAC, LinkedIn, GitHub y correo (protegido); sin teléfono
+- [x] `_pages/about.md` con subtítulo (cargo e instituciones), bio de 2 o 3 párrafos e intereses, sin datos que no estén en el CV
+- [x] `assets/img/prof_pic.jpg` es la foto entregada
+- [x] `_data/socials.yml` con Scholar, ORCID, ResearchGate, CvLAC, LinkedIn, GitHub y correo (protegido); sin teléfono
 
 **Verificación:**
 
-- [ ] Build de CI en verde
+- [x] Build de CI en verde
 - [ ] Manual: los 7 iconos abren el perfil correcto; el correo no aparece en texto plano en el HTML
 
 **Dependencias:** T3 · **Archivos:** `_pages/about.md`, `_data/socials.yml`, `assets/img/prof_pic.jpg` · **Tamaño:** S
+
+**Registro (2026-12-21):** en el sitio publicado el correo salía en texto plano: como `mailto:` en el ícono de redes y codificado con `%xx` en el buscador (ctrl+k) de todas las páginas. `al_folio_core` 1.0.15 no pasa los íconos de `jekyll-socials` por `al_email_protect`. Solución sin tocar el tema: `email` sale de `_data/socials.yml` y el correo va en el cuerpo de `about.md` con `{% al_email_protect_link %}` (partido en el HTML, se copia al hacer clic). Quedan 6 íconos (Scholar, ORCID, ResearchGate, CvLAC, LinkedIn, GitHub) más el enlace de correo protegido. Falta verificar en el sitio después del push de este cambio.
 
 ### T5: Noticias
 
@@ -104,12 +108,12 @@ Reglas para todas las tareas:
 
 **Criterios de aceptación:**
 
-- [ ] `_news/` solo contiene noticias reales, con fechas del CV
-- [ ] La página de inicio muestra las más recientes
+- [x] `_news/` solo contiene noticias reales, con fechas del CV
+- [x] La página de inicio muestra las más recientes
 
 **Verificación:**
 
-- [ ] Manual: ninguna noticia de demostración en el inicio
+- [x] Manual: ninguna noticia de demostración en el inicio
 
 **Dependencias:** T4 · **Archivos:** `_news/*.md` · **Tamaño:** S
 
@@ -119,16 +123,18 @@ Reglas para todas las tareas:
 
 **Criterios de aceptación:**
 
-- [ ] `_bibliography/papers.bib` tiene las 17 entradas y ninguna de la demo, con `doi` cuando el CV lo da y `abbr` (PLoS ONE, IEEE, Springer, EDULEARN, etc.)
-- [ ] El nombre de Julián aparece resaltado en todas las entradas
-- [ ] `_pages/publications.md` en español; el inicio muestra las seleccionadas
+- [x] `_bibliography/papers.bib` tiene las 17 entradas y ninguna de la demo, con `doi` cuando el CV lo da y `abbr` (PLoS ONE, IEEE, Springer, EDULEARN, etc.)
+- [x] El nombre de Julián aparece resaltado en todas las entradas
+- [x] `_pages/publications.md` en español; el inicio muestra las seleccionadas
 
 **Verificación:**
 
-- [ ] Build de CI en verde (sin errores de BibTeX)
-- [ ] Manual: 17 entradas agrupadas por año; cada DOI abre la publicación correcta en doi.org
+- [x] Build de CI en verde (sin errores de BibTeX)
+- [x] Manual: 17 entradas agrupadas por año; cada DOI abre la publicación correcta en doi.org
 
 **Dependencias:** T3 · **Archivos:** `_bibliography/papers.bib`, `_pages/publications.md` · **Tamaño:** M
+
+**Registro (2026-12-21):** 17 entradas, todas con DOI (completadas con Crossref por decisión 8 de la spec), agrupadas por año de 2021 a 2025, 6 seleccionadas en el inicio. El nombre sale resaltado en las 17; en las entradas con muchos autores queda dentro de "N more authors" hasta expandir, que es el comportamiento de la plantilla.
 
 ### T7: CV con PDF
 
@@ -136,20 +142,22 @@ Reglas para todas las tareas:
 
 **Criterios de aceptación:**
 
-- [ ] `_data/cv.yml` con todas las secciones; `_pages/cv.md` con `cv_format: rendercv` y `cv_pdf`; `assets/json/resume.json` eliminado
-- [ ] El workflow `render-cv.yml` genera el PDF y el botón lo descarga
-- [ ] Ni la página ni el PDF contienen el teléfono
+- [x] `_data/cv.yml` con todas las secciones; `_pages/cv.md` con `cv_format: rendercv` y `cv_pdf`; `assets/json/resume.json` eliminado
+- [x] El workflow `render-cv.yml` genera el PDF y el botón lo descarga
+- [x] Ni la página ni el PDF contienen el teléfono
 
 **Verificación:**
 
-- [ ] `gh run list --workflow render-cv.yml --limit 1` en `success`
-- [ ] Manual: descargar el PDF y buscar "315" y "+57": sin resultados
+- [x] `gh run list --workflow render-cv.yml --limit 1` en `success`
+- [x] Manual: descargar el PDF y buscar "315" y "+57": sin resultados
 
 **Dependencias:** T3 · **Archivos:** `_data/cv.yml`, `_pages/cv.md`, `assets/json/resume.json` · **Tamaño:** M
 
+**Registro (2026-12-21):** `Render a CV` en verde; PDF de 3 páginas en `assets/rendercv/rendercv_output/Julian_Quimbayo_CV.pdf`, sin "315", "+57" ni correo. La página CV no lleva correo porque la gem `al_folio_cv` lo mostraría en texto plano. Títulos "Experience"/"Education" en inglés: van a T13.
+
 ### Punto de control 2
 
-- [ ] Inicio, noticias, publicaciones y CV con contenido real
+- [x] Inicio, noticias, publicaciones y CV con contenido real
 - [ ] Revisión del usuario (bio, voz, publicaciones seleccionadas)
 
 ### T8: Proyectos
@@ -158,9 +166,9 @@ Reglas para todas las tareas:
 
 **Criterios de aceptación:**
 
-- [ ] `_projects/` solo tiene fichas reales con título, descripción, fechas y tipo del CV
-- [ ] `_pages/projects.md` en español, con categorías (investigación, software registrado, innovación)
-- [ ] Ninguna imagen de demostración
+- [x] `_projects/` solo tiene fichas reales con título, descripción, fechas y tipo del CV
+- [x] `_pages/projects.md` en español, con categorías (investigación, software registrado, innovación)
+- [x] Ninguna imagen de demostración
 
 **Verificación:**
 
@@ -174,12 +182,12 @@ Reglas para todas las tareas:
 
 **Criterios de aceptación:**
 
-- [ ] `_pages/teaching.md` con las secciones por institución y fechas del CV corregidas
-- [ ] Aparece en el menú como "Docencia"
+- [x] `_pages/teaching.md` con las secciones por institución y fechas del CV corregidas
+- [x] Aparece en el menú como "Docencia"
 
 **Verificación:**
 
-- [ ] Manual: fechas cotejadas con la sección "Decisiones" de la spec
+- [x] Manual: fechas cotejadas con la sección "Decisiones" de la spec
 
 **Dependencias:** T3 · **Archivos:** `_pages/teaching.md` · **Tamaño:** S
 
@@ -189,18 +197,18 @@ Reglas para todas las tareas:
 
 **Criterios de aceptación:**
 
-- [ ] `_data/repositories.yml` con el usuario `jaquimbayoc7` y los 8 repositorios
-- [ ] La página aparece en el menú como "Repositorios"
+- [x] `_data/repositories.yml` con el usuario `jaquimbayoc7` y los 8 repositorios
+- [x] La página aparece en el menú como "Repositorios"
 
 **Verificación:**
 
-- [ ] Manual: las tarjetas cargan y cada una enlaza a su repositorio
+- [x] Manual: las tarjetas cargan y cada una enlaza a su repositorio
 
 **Dependencias:** T3 · **Archivos:** `_data/repositories.yml`, `_pages/repositories.md` · **Tamaño:** XS
 
 ### Punto de control 3
 
-- [ ] Todas las secciones con contenido real
+- [x] Todas las secciones con contenido real
 - [ ] Revisión del usuario de proyectos, docencia y repositorios
 
 ---

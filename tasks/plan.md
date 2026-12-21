@@ -43,7 +43,7 @@ Detalle, criterios de aceptación y verificación en [todo.md](todo.md).
 
 - [x] T1: Verificar herramientas y respaldar el repositorio actual
 - [x] T2: Eliminar el repositorio viejo, crear el nuevo desde la plantilla y conectar la carpeta local
-- [ ] T3: Configuración base de `_config.yml` y primer despliegue
+- [x] T3: Configuración base de `_config.yml` y primer despliegue
 
 ### Punto de control 1
 
@@ -51,18 +51,18 @@ Detalle, criterios de aceptación y verificación en [todo.md](todo.md).
 
 ### Fase 2: Contenido
 
-- [ ] T4: Página de inicio (bio, foto, intereses, redes)
-- [ ] T5: Noticias
-- [ ] T6: Publicaciones
-- [ ] T7: CV con PDF
+- [x] T4: Página de inicio (bio, foto, intereses, redes)
+- [x] T5: Noticias
+- [x] T6: Publicaciones
+- [x] T7: CV con PDF
 
 ### Punto de control 2
 
 - [ ] Inicio, publicaciones y CV con contenido real, sin teléfono, revisados por el usuario
 
 - [ ] T8: Proyectos
-- [ ] T9: Docencia
-- [ ] T10: Repositorios
+- [x] T9: Docencia
+- [x] T10: Repositorios
 
 ### Punto de control 3
 

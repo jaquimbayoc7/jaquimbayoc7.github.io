@@ -10,4 +10,6 @@ cvlac: # CvLAC (Minciencias): entrada personalizada con ícono de Academicons
   url: https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001538130
 linkedin_username: julian-quimbayo-castro-11707463 # LinkedIn
 github_username: jaquimbayoc7 # GitHub
-email: jaquimbayoc7@gmail.com # protegido con protect_email en _config.yml
+# El correo NO va aquí: jekyll-socials y el buscador (ctrl+k) lo publican como mailto: sin la protección de
+# al_email_protect (al_folio_core 1.0.15 no la aplica a los iconos). Está en _pages/about.md con
+# {% al_email_protect_link %}, que lo publica partido y lo copia al portapapeles al hacer clic.
