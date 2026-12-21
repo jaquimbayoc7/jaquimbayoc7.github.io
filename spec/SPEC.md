@@ -188,3 +188,9 @@ No hay código propio que probar con pruebas unitarias. La verificación es:
 5. **Voz de la bio:** sin respuesta; se usa primera persona, como el sitio de referencia. Se puede ajustar en la revisión.
 6. **Herramientas locales:** sin confirmar. La primera tarea del plan verifica si hay Docker; si no, se valida con el build de GitHub Actions.
 7. **Repositorio actual:** se elimina y se crea el nuevo. Antes se guarda una copia local (`git clone --mirror`) fuera del proyecto.
+
+## Decisiones (segunda ronda, 2026-12-21)
+
+8. **Publicaciones.** Se completan autores, DOI, páginas y venue con los registros de Crossref (IEEE Xplore, Springer, EDULEARN, CIE). Las dos de 2025 que no tenían venue son de AmITIC 2025 (IEEE). "Effect of Early Intervention… CS1" se publica con año **2025**, como en el CV, aunque Crossref la fecha en octubre de 2024.
+9. **Cargos actuales.** CUN: "Docente de tiempo completo, Especialización en Analítica de Datos y Especialización en Inteligencia de Negocio", desde agosto de 2026. Universidad Central: "Docente de Machine Learning, Maestría en Analítica de Datos". La certificación de idioma es **TOEFL ITP** (el CV dice IPT por error).
+10. **Textos fijos en inglés e idioma del sitio.** Los textos que la plantilla no traduce (por ejemplo "Experience", "Education", "Contact Information", "Present" en la página del CV) se dejan como están en V1. Al final, cuando el producto esté listo, se hace la tarea T13: traducirlos y dejar preparado el sitio para cambiar a inglés con un plugin de idiomas (por ejemplo `jekyll-polyglot` o el que recomiende al-folio v1). Esto adelanta parte de "Versión en inglés" de V2, pero solo la infraestructura y los textos fijos, no la traducción del contenido.

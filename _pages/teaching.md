@@ -9,7 +9,7 @@ nav_order: 6
 
 ## Universidad Central
 
-**Docente, Maestría en Analítica de Datos** · Bogotá (virtual) · septiembre de 2026 – actualidad
+**Docente de Machine Learning, Maestría en Analítica de Datos** · Bogotá (virtual) · septiembre de 2026 – actualidad
 
 Docencia en modalidad virtual en la Maestría en Analítica de Datos.
 
@@ -18,7 +18,7 @@ Docencia en modalidad virtual en la Maestría en Analítica de Datos.
 
 ## CUN – Corporación Unificada Nacional
 
-**Docente, Especialización en Analítica de Datos y Especialización en Inteligencia de Negocio** · virtual · agosto de 2026 – actualidad
+**Docente de tiempo completo, Especialización en Analítica de Datos y Especialización en Inteligencia de Negocio** · virtual · agosto de 2026 – actualidad
 
 Docencia en modalidad virtual en programas de posgrado, orientada a la aplicación de datos, estadística e inteligencia de negocio a problemas reales de las organizaciones.
 

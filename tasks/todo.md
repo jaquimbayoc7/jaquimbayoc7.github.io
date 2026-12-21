@@ -243,6 +243,23 @@ Reglas para todas las tareas:
 
 **Dependencias:** T11 · **Archivos:** los que haya que corregir · **Tamaño:** S
 
+### T13: Textos fijos en español y base para cambiar a inglés
+
+**Descripción:** Se hace al final, cuando el producto esté aprobado (decisión 10 de la spec). Traducir los textos fijos que la plantilla deja en inglés y preparar el sitio para cambiar a inglés con un plugin de idiomas.
+
+**Criterios de aceptación:**
+
+- [ ] Inventario de textos fijos en inglés que quedan (página CV: "Experience", "Education", "Contact Information", "Present"; otros que aparezcan)
+- [ ] Propuesta de plugin de idiomas compatible con al-folio v1 (por ejemplo `jekyll-polyglot`), con su impacto en `Gemfile` y `_config.yml`, aprobada por el usuario antes de agregarlo
+- [ ] Los textos fijos salen en español en la versión `es`, y existe el selector de idioma o queda documentado cómo activarlo
+
+**Verificación:**
+
+- [ ] Build de CI en verde
+- [ ] Manual: la página CV ya no muestra títulos en inglés en la versión en español
+
+**Dependencias:** Punto de control final · **Archivos:** `_config.yml`, `Gemfile`, `_data/cv.yml` y los que indique el plugin · **Tamaño:** M
+
 ### Punto de control final
 
 - [ ] Los 8 criterios de éxito de la spec se cumplen

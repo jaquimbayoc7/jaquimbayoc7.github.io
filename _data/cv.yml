@@ -33,7 +33,7 @@ cv:
 
     Experience:
       - company: Universidad Central
-        position: Docente, Maestría en Analítica de Datos
+        position: Docente de Machine Learning, Maestría en Analítica de Datos
         location: Bogotá, Colombia (virtual)
         start_date: 2026-09
         end_date: present
@@ -43,7 +43,7 @@ cv:
           - "Proyecto de Intervención 2: tutoría de proyectos aplicados de analítica en organizaciones, desde la formulación del problema hasta el diseño metodológico, con encuentros sincrónicos."
 
       - company: CUN - Corporación Unificada Nacional
-        position: Docente, Especialización en Analítica de Datos y Especialización en Inteligencia de Negocio
+        position: Docente de tiempo completo, Especialización en Analítica de Datos y Especialización en Inteligencia de Negocio
         location: Virtual
         start_date: 2026-08
         end_date: present
@@ -166,7 +166,7 @@ cv:
 
     Idiomas:
       - label: Inglés
-        details: B1, TOEFL IPT (British Council, mar. 2026 - mar. 2028); B2, EF SET English Certificate, 59/100 (EF SET, ago. 2021).
+        details: B1, TOEFL ITP (British Council, mar. 2026 - mar. 2028); B2, EF SET English Certificate, 59/100 (EF SET, ago. 2021).
 
     Servicio como evaluador:
       - label: Frontiers (revista internacional Q1)

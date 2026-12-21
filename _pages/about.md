@@ -2,7 +2,7 @@
 layout: about
 title: Sobre mí
 permalink: /
-subtitle: Docente de la Maestría en Analítica de Datos, Universidad Central · Docente de Especializaciones, CUN
+subtitle: Docente de Machine Learning, Maestría en Analítica de Datos, Universidad Central · Docente de tiempo completo, Especializaciones en Analítica de Datos e Inteligencia de Negocio, CUN
 
 profile:
   align: right
@@ -24,7 +24,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Soy docente de posgrado en modalidad virtual, con más de 10 años de experiencia en educación superior. Enseño Machine Learning y Proyecto de Intervención 2 en la Maestría en Analítica de Datos de la Universidad Central, y cursos de big data, estadística, bodegas de datos e inteligencia de negocio en las Especializaciones en Analítica de Datos e Inteligencia de Negocio de la CUN. Antes fui docente, investigador y coordinador de especializaciones en la Corporación Universitaria del Huila (CORHUILA), donde participé en la creación de programas ante el Ministerio de Educación Nacional.
+Soy docente de posgrado en modalidad virtual, con más de 10 años de experiencia en educación superior. Enseño Machine Learning y Proyecto de Intervención 2 en la Maestría en Analítica de Datos de la Universidad Central, y, como docente de tiempo completo, cursos de big data, estadística, bodegas de datos e inteligencia de negocio en las Especializaciones en Analítica de Datos e Inteligencia de Negocio de la CUN. Antes fui docente, investigador y coordinador de especializaciones en la Corporación Universitaria del Huila (CORHUILA), donde participé en la creación de programas ante el Ministerio de Educación Nacional.
 
 Actualmente curso el Doctorado en Inteligencia Artificial y Ética en Algoritmia Aplicada en UNADE y la Maestría en Computación para el Desarrollo de Aplicaciones Inteligentes en la Universidad del Valle. Tengo más de 5 años de experiencia en la industria como científico de datos y líder técnico de Business Intelligence, en proyectos de machine learning, NLP y analítica avanzada para los sectores financiero, retail, asegurador y piscícola. Esa experiencia me permite llevar al aula casos reales de aplicación de modelos computacionales a problemas del sector productivo.
 
