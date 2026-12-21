@@ -283,16 +283,16 @@ Reglas para todas las tareas:
 
 **Criterios de aceptación:**
 
-- [ ] Inventario de textos fijos en inglés (página CV: "Experience", "Education", "Contact Information", "Present"; otros que aparezcan)
-- [ ] Prueba de `jekyll-polyglot` en una rama aparte: build en verde, publicaciones, CV y buscador funcionando en `/` y en `/en/`, y tiempo de build anotado. Si falla, se usa la alternativa sin plugin (páginas en `/en/`)
-- [ ] El usuario aprueba el enfoque (y el cambio en `Gemfile` y `_config.yml`, si hay plugin) antes de pasarlo a `main`
-- [ ] Selector "Español / English" en el menú, en todas las páginas
-- [ ] La versión en español sigue en `/` sin cambios de contenido ni de rutas
+- [x] Inventario de textos fijos en inglés (página CV: "Experience", "Education", "Contact Information", "Present"; otros que aparezcan)
+- [x] Prueba de `jekyll-polyglot` en una rama aparte: build en verde, publicaciones, CV y buscador funcionando en `/` y en `/en/`, y tiempo de build anotado. Si falla, se usa la alternativa sin plugin (páginas en `/en/`)
+- [x] El usuario aprueba el enfoque (y el cambio en `Gemfile` y `_config.yml`, si hay plugin) antes de pasarlo a `main`
+- [x] Selector "Español / English" en el menú, en todas las páginas
+- [x] La versión en español sigue en `/` sin cambios de contenido ni de rutas
 
 **Verificación:**
 
 - [ ] Build de CI en verde
-- [ ] Manual: el selector cambia de idioma en cada página y vuelve a la misma página en el otro idioma
+- [x] El selector cambia de idioma en cada página y vuelve a la misma página en el otro idioma (verificado en el build local, incluidas las fichas de proyectos)
 
 **Dependencias:** Punto de control final · **Archivos:** `_config.yml`, `Gemfile`, `Gemfile.lock` y los que indique el enfoque · **Tamaño:** M
 
@@ -302,18 +302,29 @@ Reglas para todas las tareas:
 
 **Criterios de aceptación:**
 
-- [ ] Todas las secciones del menú (8) tienen versión en inglés, traducida del texto en español aprobado, sin datos nuevos
-- [ ] Los títulos de las publicaciones quedan en su idioma original; los textos de la página de publicaciones, en inglés
-- [ ] CV en inglés: segundo archivo de RenderCV y su PDF, sin teléfono y sin correo en texto plano
-- [ ] El correo sigue protegido también en la versión en inglés
+- [x] Todas las secciones del menú (8) tienen versión en inglés, traducida del texto en español aprobado, sin datos nuevos
+- [x] Los títulos de las publicaciones quedan en su idioma original; los textos de la página de publicaciones, en inglés
+- [x] CV en inglés: segundo archivo de RenderCV y su PDF, sin teléfono y sin correo en texto plano
+- [x] El correo sigue protegido también en la versión en inglés
 
 **Verificación:**
 
 - [ ] Build de CI y "Render a CV" en verde
 - [ ] Manual: recorrido completo en inglés, en escritorio y a 375 px
-- [ ] Revisión del usuario del texto en inglés
+- [ ] Revisión del usuario del texto en inglés (pendiente)
 
 **Dependencias:** T13 · **Archivos:** páginas, `_news/`, `_projects/`, `_data/` (CV en inglés) según el enfoque de T13 · **Tamaño:** L
+
+**Registro T13 y T14 (2026-12-21):**
+
+- Prueba de `jekyll-polyglot` 1.14.0 en la rama `t13-polyglot` (worktree aparte), compilando en Docker con Ruby 3.3.5 como el CI: unos 5 s, 26 páginas por idioma. La versión en español queda idéntica a `main` salvo el enlace "English" y los textos fijos del CV.
+- Decisiones del usuario: selector sobrescribiendo el menú del tema (en vez de enlaces sin tocar layouts, que dejaban carpetas `https:` de más) y plugin aprobado.
+- 4 overrides registrados en `.al-folio-overrides.yml`; `al-folio upgrade audit` sin hallazgos.
+- CV: secciones "Experiencia"/"Educación" en español también en el PDF; "present" sale como "actualidad". En `/en/`, polyglot fusionaba el CV en inglés con el español (secciones duplicadas): el override toma `site.data.en.cv`.
+- Traducción hecha por 4 agentes y unificada (programas, premio, MEN, título del proyecto LLM). Sin datos nuevos.
+- Verificado en el build local: menú y selector en las 52 páginas, 8 fichas en inglés sin duplicados, noticias y publicaciones en inglés, sin teléfono, sin correo en texto plano ni `mailto:` en ningún idioma, Prettier en verde.
+- Pendiente tras el push: CI en verde, PDF en inglés generado por el workflow, recorrido en el sitio publicado y revisión del texto en inglés por el usuario.
+- Detalle menor de la plantilla: la página individual de cada noticia toma su título del nombre del archivo ("2021 Premios"), en ambos idiomas.
 
 ### Punto de control final
 

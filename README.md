@@ -18,6 +18,24 @@ El sitio está hecho con [Jekyll](https://jekyllrb.com/) y la plantilla [al-foli
 | CV (página y PDF)                 | `_data/cv.yml` (formato [RenderCV](https://docs.rendercv.com))            |
 | Nombre, descripción, idioma, menú | `_config.yml` y el frontmatter (`nav`, `nav_order`) de cada página        |
 
+## Español e inglés
+
+El sitio se lee en español (`/`) y en inglés (`/en/`) con [jekyll-polyglot](https://github.com/untra/polyglot). El enlace "English / Español" del menú lleva a la misma página en el otro idioma.
+
+- Cada traducción es un archivo con `lang: en` y el **mismo `permalink`** que el original: `_pages/en/`, `_news/en/` y `_projects/en/`. Si una página no tiene traducción, en `/en/` se muestra la versión en español.
+- El CV en inglés está en `_data/en/cv.yml`; el workflow **Render a CV** genera `Julian_Quimbayo_CV_en.pdf`. Los textos fijos de la página CV salen de `_data/cv_labels.yml`.
+- En las traducciones, enlaza a otras páginas con `{{ '/ruta/' | relative_url }}`, no con `{% link %}`: en la versión inglesa polyglot reemplaza el documento en español y `{% link %}` falla.
+- Al cambiar un texto en español, actualiza también su traducción.
+
+### Archivos del tema sobrescritos
+
+Para el selector de idioma y el CV bilingüe se sobrescribieron 4 plantillas de los gems (registradas en `.al-folio-overrides.yml`):
+
+- `_includes/header.liquid` (de `al_folio_core` 1.0.15): selector de idioma.
+- `_includes/cv/render.liquid`, `experience.liquid` y `education.liquid` (de `al_folio_cv` 1.0.2): textos fijos por idioma y CV en inglés.
+
+Al subir la versión de esos gems, ejecuta `bundle exec al-folio upgrade audit`: avisa si la plantilla original cambió. En ese caso, copia la nueva y repón solo los bloques marcados con el comentario "Override local".
+
 ## Cómo se publica
 
 Cada push a `main` ejecuta el workflow **Deploy site**, que construye el sitio y lo deja en la rama `gh-pages`. GitHub Pages sirve esa rama. No edites `gh-pages` a mano.

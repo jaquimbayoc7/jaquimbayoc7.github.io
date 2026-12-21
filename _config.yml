@@ -706,7 +706,7 @@ jsonresume:
   - references
 
 # -----------------------------------------------------------------------------
-# Idiomas (jekyll-polyglot) — prueba T13
+# Idiomas (jekyll-polyglot, T13): español en /, inglés en /en/. Traducciones con lang: en y el mismo permalink.
 # -----------------------------------------------------------------------------
 
 languages: ["es", "en"]
