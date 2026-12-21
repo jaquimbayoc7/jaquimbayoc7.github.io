@@ -4,7 +4,7 @@ permalink: /publications/
 title: Publicaciones
 description: Artículos en revistas y ponencias en congresos, en orden cronológico inverso. Generado con jekyll-scholar.
 nav: true
-nav_order: 2
+nav_order: 1
 ---
 
 <!-- _pages/publications.md -->

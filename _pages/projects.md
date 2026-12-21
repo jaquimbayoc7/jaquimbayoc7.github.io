@@ -4,7 +4,7 @@ title: Proyectos
 permalink: /projects/
 description: Proyectos de investigación, registros de software e innovaciones de proceso.
 nav: true
-nav_order: 3
+nav_order: 2
 display_categories: [investigación, software registrado]
 horizontal: false
 ---

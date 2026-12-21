@@ -4,7 +4,7 @@ permalink: /teaching/
 title: Docencia
 description: Cursos de posgrado y pregrado, coordinación académica y creación de programas.
 nav: true
-nav_order: 6
+nav_order: 3
 ---
 
 ## Universidad Central

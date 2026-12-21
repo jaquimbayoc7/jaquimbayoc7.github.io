@@ -77,7 +77,7 @@ Reglas para todas las tareas:
 ### Punto de control 1
 
 - [x] Sitio publicado con la demo y el workflow en verde
-- [ ] Revisión con el usuario antes de seguir
+- [x] Revisión con el usuario antes de seguir
 
 ---
 
@@ -158,7 +158,7 @@ Reglas para todas las tareas:
 ### Punto de control 2
 
 - [x] Inicio, noticias, publicaciones y CV con contenido real
-- [ ] Revisión del usuario (bio, voz, publicaciones seleccionadas)
+- [x] Revisión del usuario (bio, voz, publicaciones seleccionadas) (aprobado el 2026-12-21)
 
 ### T8: Proyectos
 
@@ -209,7 +209,7 @@ Reglas para todas las tareas:
 ### Punto de control 3
 
 - [x] Todas las secciones con contenido real
-- [ ] Revisión del usuario de proyectos, docencia y repositorios
+- [x] Revisión del usuario de proyectos, docencia y repositorios (aprobado el 2026-12-21)
 
 ---
 
@@ -223,7 +223,7 @@ Reglas para todas las tareas:
 
 - [ ] El menú tiene exactamente las 6 secciones, en ese orden
 - [ ] Una búsqueda en el sitio (ctrl+k) de "Einstein", "al-folio" o "lorem" no devuelve contenido de demostración
-- [ ] `README.md` del repositorio describe el sitio y cómo actualizarlo
+- [x] `README.md` del repositorio describe el sitio y cómo actualizarlo
 
 **Verificación:**
 
