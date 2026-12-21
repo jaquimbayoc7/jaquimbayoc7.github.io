@@ -267,6 +267,7 @@ plugins:
   - jekyll/scholar
   - jekyll-sitemap
   - jekyll-socials
+  - jekyll-polyglot
   - jekyll-tabs
   - jekyll-terser
   - jekyll-toc
@@ -703,3 +704,12 @@ jsonresume:
   - languages
   - interests
   - references
+
+# -----------------------------------------------------------------------------
+# Idiomas (jekyll-polyglot) — prueba T13
+# -----------------------------------------------------------------------------
+
+languages: ["es", "en"]
+default_lang: "es"
+exclude_from_localization: ["assets", "robots.txt", "sitemap.xml", "feed.xml", "404.html"]
+parallel_localization: false

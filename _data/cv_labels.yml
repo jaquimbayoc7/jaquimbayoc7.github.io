@@ -1,0 +1,25 @@
+# Textos fijos de la página CV por idioma (los usa el override _includes/cv/render.liquid).
+es:
+  contact_information: Información de contacto
+  name: Nombre
+  professional_title: Cargo
+  email: Correo
+  phone: Teléfono
+  location: Ubicación
+  website: Sitio web
+  professional_summary: Perfil profesional
+  experience: Experiencia
+  education: Educación
+  present: actualidad
+en:
+  contact_information: Contact information
+  name: Name
+  professional_title: Professional title
+  email: Email
+  phone: Phone
+  location: Location
+  website: Website
+  professional_summary: Professional summary
+  experience: Experience
+  education: Education
+  present: present
