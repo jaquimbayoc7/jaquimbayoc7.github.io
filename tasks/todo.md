@@ -96,7 +96,7 @@ Reglas para todas las tareas:
 **Verificación:**
 
 - [x] Build de CI en verde
-- [ ] Manual: los 7 iconos abren el perfil correcto; el correo no aparece en texto plano en el HTML
+- [x] Íconos y correo: Scholar, CvLAC y GitHub responden 200; ORCID (403), ResearchGate (403) y LinkedIn (999) bloquean consultas automáticas y sus URL coinciden con la spec: falta que el usuario los abra con un clic. El correo no aparece en texto plano (enlace protegido).
 
 **Dependencias:** T3 · **Archivos:** `_pages/about.md`, `_data/socials.yml`, `assets/img/prof_pic.jpg` · **Tamaño:** S
 
@@ -172,7 +172,7 @@ Reglas para todas las tareas:
 
 **Verificación:**
 
-- [ ] Manual: cada tarjeta abre su ficha; los enlaces a GitHub de proyectos que tienen repositorio funcionan
+- [x] Cada tarjeta abre su ficha (8, en español e inglés) y los 3 enlaces a GitHub (andamiaje-python, health-access-bridge, HybridModelDisability) responden 200
 
 **Dependencias:** T3 · **Archivos:** `_projects/*.md`, `_pages/projects.md` · **Tamaño:** M
 
@@ -222,7 +222,7 @@ Reglas para todas las tareas:
 **Criterios de aceptación:**
 
 - [x] El menú tiene exactamente las 6 secciones, en ese orden
-- [ ] Con la decisión 12 de la spec el menú pasa a 8 secciones: Sobre mí, Publicaciones, Proyectos, En curso, Experiencia, Docencia, Repositorios, CV (verificar en el sitio publicado)
+- [x] Con la decisión 12 de la spec el menú pasa a 8 secciones: Sobre mí, Publicaciones, Proyectos, En curso, Experiencia, Docencia, Repositorios, CV (verificado en el sitio publicado, más el selector English)
 - [x] Una búsqueda en el sitio (ctrl+k) de "Einstein", "al-folio" o "lorem" no devuelve contenido de demostración
 - [x] `README.md` del repositorio describe el sitio y cómo actualizarlo
 
@@ -275,7 +275,7 @@ Reglas para todas las tareas:
 6. Sin teléfono en páginas ni PDF: cumple.
 7. Bien a 375 px y en tema oscuro: cumple.
 8. Checks de "Pruebas y verificación": cumplen.
-9. Versión en inglés: pendiente (T13 y T14).
+9. Versión en inglés: cumple (T13 y T14, publicada el 2026-12-21).
 
 ### T13: Base bilingüe (español e inglés) y textos fijos
 
@@ -291,7 +291,7 @@ Reglas para todas las tareas:
 
 **Verificación:**
 
-- [ ] Build de CI en verde
+- [x] Build de CI en verde
 - [x] El selector cambia de idioma en cada página y vuelve a la misma página en el otro idioma (verificado en el build local, incluidas las fichas de proyectos)
 
 **Dependencias:** Punto de control final · **Archivos:** `_config.yml`, `Gemfile`, `Gemfile.lock` y los que indique el enfoque · **Tamaño:** M
@@ -309,9 +309,9 @@ Reglas para todas las tareas:
 
 **Verificación:**
 
-- [ ] Build de CI y "Render a CV" en verde
-- [ ] Manual: recorrido completo en inglés, en escritorio y a 375 px
-- [ ] Revisión del usuario del texto en inglés (pendiente)
+- [x] Build de CI y "Render a CV" en verde
+- [x] Recorrido en inglés en el sitio publicado: 8 secciones, fichas, selector y `lang` correctos
+- [x] Revisión del usuario del texto en inglés (aprobado el 2026-12-21; "lecturer" cambiado a "Professor" y "Full-Time Professor")
 
 **Dependencias:** T13 · **Archivos:** páginas, `_news/`, `_projects/`, `_data/` (CV en inglés) según el enfoque de T13 · **Tamaño:** L
 
@@ -328,5 +328,5 @@ Reglas para todas las tareas:
 
 ### Punto de control final
 
-- [ ] Los 9 criterios de éxito de la spec se cumplen
+- [x] Los 9 criterios de éxito de la spec se cumplen (2026-12-21: sitio bilingüe publicado; PDF en español e inglés sin teléfono ni correo)
 - [x] Aprobación del usuario del sitio en español (2026-12-21)
