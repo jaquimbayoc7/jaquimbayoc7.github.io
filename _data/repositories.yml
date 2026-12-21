@@ -1,14 +1,14 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - jaquimbayoc7
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - jaquimbayoc7/health-access-bridge
+  - jaquimbayoc7/andamiaje-python
+  - jaquimbayoc7/fine-tuning-nlp-transformers
+  - jaquimbayoc7/Api-Prediccion-Regresion-Cuantiles-SLA-Tickets
+  - jaquimbayoc7/mamba-student-profiles
+  - jaquimbayoc7/HybridModelDisability
+  - jaquimbayoc7/etlweatherstack
+  - jaquimbayoc7/fundamentos-datos-python
