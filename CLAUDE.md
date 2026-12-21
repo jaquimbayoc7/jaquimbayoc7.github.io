@@ -3,12 +3,14 @@
 Proyecto independiente: sitio personal en GitHub Pages con Jekyll y la plantilla al-folio. No tiene relación con CasberAI.
 
 Antes de trabajar, lee:
+
 - [spec/SPEC.md](spec/SPEC.md): qué se construye, límites y criterios de éxito.
 - [tasks/plan.md](tasks/plan.md) y [tasks/todo.md](tasks/todo.md): plan y siguiente tarea sin marcar.
 
 Al terminar una tarea, márcala en `tasks/todo.md`.
 
 Reglas que no cambian:
+
 - `spec/insumos/` nunca se sube: el CV original en PDF trae el teléfono. Revisa `git status` antes de cada commit.
 - No se publican teléfono ni dirección. El correo va protegido contra bots.
 - Todo dato publicado se coteja contra el CV y la sección "Decisiones" de la spec. Nada se inventa.

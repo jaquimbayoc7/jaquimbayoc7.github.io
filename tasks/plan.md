@@ -40,20 +40,24 @@ T6 a T10 son independientes entre sí; pueden ir en paralelo o en cualquier orde
 Detalle, criterios de aceptación y verificación en [todo.md](todo.md).
 
 ### Fase 1: Base
-- [ ] T1: Verificar herramientas y respaldar el repositorio actual
-- [ ] T2: Eliminar el repositorio viejo, crear el nuevo desde la plantilla y conectar la carpeta local
+
+- [x] T1: Verificar herramientas y respaldar el repositorio actual
+- [x] T2: Eliminar el repositorio viejo, crear el nuevo desde la plantilla y conectar la carpeta local
 - [ ] T3: Configuración base de `_config.yml` y primer despliegue
 
 ### Punto de control 1
+
 - [ ] `https://jaquimbayoc7.github.io` sirve al-folio (aún con demo) y el workflow "Deploy site" está en verde
 
 ### Fase 2: Contenido
+
 - [ ] T4: Página de inicio (bio, foto, intereses, redes)
 - [ ] T5: Noticias
 - [ ] T6: Publicaciones
 - [ ] T7: CV con PDF
 
 ### Punto de control 2
+
 - [ ] Inicio, publicaciones y CV con contenido real, sin teléfono, revisados por el usuario
 
 - [ ] T8: Proyectos
@@ -61,26 +65,29 @@ Detalle, criterios de aceptación y verificación en [todo.md](todo.md).
 - [ ] T10: Repositorios
 
 ### Punto de control 3
+
 - [ ] Todas las secciones del menú con contenido real, revisadas por el usuario
 
 ### Fase 3: Cierre
+
 - [ ] T11: Limpieza del menú y del contenido de demostración
 - [ ] T12: Verificación final (Prettier, enlaces, Lighthouse, móvil, tema oscuro, cotejo con el CV)
 
 ### Punto de control final
+
 - [ ] Se cumplen los 8 criterios de éxito de la spec
 
 ## Riesgos y mitigaciones
 
-| Riesgo | Impacto | Mitigación |
-|---|---|---|
-| `gh` no tiene el permiso `delete_repo` | Medio | `gh auth refresh -h github.com -s delete_repo` en T1; si no, se borra desde Settings del repositorio en la web |
-| El primer despliegue falla por permisos de Actions o Pages | Alto | Se hace en T3 con la demo, antes del contenido. Pasos: permisos "Read and write" en Actions y Pages desde la rama `gh-pages` |
-| No hay Docker/WSL2 para la vista local | Medio | Se valida con el build de CI y el sitio publicado. Opcional: Ruby local con `bundle exec jekyll serve` |
-| `lang: es` no traduce todos los textos fijos del tema | Bajo | Se revisa en T11; lo que no se traduzca se queda en inglés o se ajusta solo en `_config.yml` y páginas propias |
-| Datos de publicaciones incompletos (2 entradas de 2025 sin venue completo) | Bajo | Se publican con lo que dice el CV; se marcan para que el usuario complete DOI o enlace |
-| Subir por error el CV original con el teléfono | Alto | `.gitignore` en T2 y revisión de `git status` antes de cada commit |
-| El nombre aparece de varias formas en los autores | Bajo | `scholar.last_name` y `first_name` con todas las variantes; se revisa en T6 |
+| Riesgo                                                                     | Impacto | Mitigación                                                                                                                   |
+| -------------------------------------------------------------------------- | ------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| `gh` no tiene el permiso `delete_repo`                                     | Medio   | `gh auth refresh -h github.com -s delete_repo` en T1; si no, se borra desde Settings del repositorio en la web               |
+| El primer despliegue falla por permisos de Actions o Pages                 | Alto    | Se hace en T3 con la demo, antes del contenido. Pasos: permisos "Read and write" en Actions y Pages desde la rama `gh-pages` |
+| No hay Docker/WSL2 para la vista local                                     | Medio   | Se valida con el build de CI y el sitio publicado. Opcional: Ruby local con `bundle exec jekyll serve`                       |
+| `lang: es` no traduce todos los textos fijos del tema                      | Bajo    | Se revisa en T11; lo que no se traduzca se queda en inglés o se ajusta solo en `_config.yml` y páginas propias               |
+| Datos de publicaciones incompletos (2 entradas de 2025 sin venue completo) | Bajo    | Se publican con lo que dice el CV; se marcan para que el usuario complete DOI o enlace                                       |
+| Subir por error el CV original con el teléfono                             | Alto    | `.gitignore` en T2 y revisión de `git status` antes de cada commit                                                           |
+| El nombre aparece de varias formas en los autores                          | Bajo    | `scholar.last_name` y `first_name` con todas las variantes; se revisa en T6                                                  |
 
 ## Preguntas abiertas
 

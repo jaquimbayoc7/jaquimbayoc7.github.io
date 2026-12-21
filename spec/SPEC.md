@@ -11,6 +11,7 @@ Publicar un sitio académico personal en `https://jaquimbayoc7.github.io`, const
 El sitio reemplaza el repositorio `jaquimbayoc7.github.io` que existe hoy (HTML, sin cambios desde octubre de 2022). Por decisión del usuario, ese repositorio se elimina y se crea uno nuevo desde la plantilla.
 
 Público del sitio:
+
 - Comités de selección y coordinaciones académicas de posgrado (convocatorias docentes, doctorado).
 - Coautores, revisores y comités de eventos (IEEE, Frontiers, ICAI).
 - Estudiantes de sus cursos, que buscan material y repositorios.
@@ -84,14 +85,14 @@ Las páginas y colecciones de ejemplo que no se usen (blog, books, dropdown de e
 
 ## Contenido por sección
 
-| Sección (menú) | Fuente | Contenido |
-|---|---|---|
-| Sobre mí (inicio) | Perfil del CV | Bio en tercera persona o primera persona (a definir), cargo actual, intereses de investigación, 5 a 8 noticias recientes, 4 a 6 publicaciones seleccionadas, iconos de redes |
-| Publicaciones | Sección Publicaciones del CV | 17 entradas: PLoS ONE (2), IEEE AmITIC (7), Springer ICAI (3), revistas (2), EDULEARN (1), 2025 sin datos completos (2). Con DOI y enlace cuando existan |
-| Proyectos | Proyectos, Registros de software, Innovación | 14 proyectos de investigación, 4 registros de software, 8 innovaciones. En tarjetas, con 6 a 8 destacados con ficha propia |
-| Docencia | Experiencia laboral | U. Central (Maestría), CUN (Especializaciones), CORHUILA (pregrado y especializaciones), creación de programas ante el MEN |
-| Repositorios | GitHub | 6 a 10 repositorios elegidos por el usuario y estadísticas de GitHub |
-| CV | CV completo | Experiencia, educación, premios, certificaciones, idiomas, servicio como evaluador, botón de PDF |
+| Sección (menú)    | Fuente                                       | Contenido                                                                                                                                                                    |
+| ----------------- | -------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Sobre mí (inicio) | Perfil del CV                                | Bio en tercera persona o primera persona (a definir), cargo actual, intereses de investigación, 5 a 8 noticias recientes, 4 a 6 publicaciones seleccionadas, iconos de redes |
+| Publicaciones     | Sección Publicaciones del CV                 | 17 entradas: PLoS ONE (2), IEEE AmITIC (7), Springer ICAI (3), revistas (2), EDULEARN (1), 2025 sin datos completos (2). Con DOI y enlace cuando existan                     |
+| Proyectos         | Proyectos, Registros de software, Innovación | 14 proyectos de investigación, 4 registros de software, 8 innovaciones. En tarjetas, con 6 a 8 destacados con ficha propia                                                   |
+| Docencia          | Experiencia laboral                          | U. Central (Maestría), CUN (Especializaciones), CORHUILA (pregrado y especializaciones), creación de programas ante el MEN                                                   |
+| Repositorios      | GitHub                                       | 6 a 10 repositorios elegidos por el usuario y estadísticas de GitHub                                                                                                         |
+| CV                | CV completo                                  | Experiencia, educación, premios, certificaciones, idiomas, servicio como evaluador, botón de PDF                                                                             |
 
 Premios y Servicio (evaluador en Frontiers e IEEE) van dentro del CV y de la página de inicio, no como páginas aparte.
 
