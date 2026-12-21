@@ -241,7 +241,7 @@ Reglas para todas las tareas:
 - [ ] Lighthouse del inicio: Rendimiento ≥ 85, Accesibilidad ≥ 90, Buenas prácticas ≥ 90, SEO ≥ 90
 - [ ] Se ve bien a 375 px de ancho y en tema oscuro
 - [ ] Ninguna página contiene el teléfono
-- [ ] El estado de los 8 criterios de éxito de la spec anotado en este archivo
+- [ ] El estado de los 9 criterios de éxito de la spec anotado en este archivo
 
 **Verificación:**
 
@@ -251,24 +251,45 @@ Reglas para todas las tareas:
 
 **Dependencias:** T11 · **Archivos:** los que haya que corregir · **Tamaño:** S
 
-### T13: Textos fijos en español y base para cambiar a inglés
+### T13: Base bilingüe (español e inglés) y textos fijos
 
-**Descripción:** Se hace al final, cuando el producto esté aprobado (decisión 10 de la spec). Traducir los textos fijos que la plantilla deja en inglés y preparar el sitio para cambiar a inglés con un plugin de idiomas.
+**Descripción:** Se hace al final, con la versión en español publicada y aprobada (decisiones 10 y 11 de la spec). Montar la base para que el sitio se lea en español y en inglés, con selector de idioma, y resolver los textos fijos que la plantilla deja en inglés.
 
 **Criterios de aceptación:**
 
-- [ ] Inventario de textos fijos en inglés que quedan (página CV: "Experience", "Education", "Contact Information", "Present"; otros que aparezcan)
-- [ ] Propuesta de plugin de idiomas compatible con al-folio v1 (por ejemplo `jekyll-polyglot`), con su impacto en `Gemfile` y `_config.yml`, aprobada por el usuario antes de agregarlo
-- [ ] Los textos fijos salen en español en la versión `es`, y existe el selector de idioma o queda documentado cómo activarlo
+- [ ] Inventario de textos fijos en inglés (página CV: "Experience", "Education", "Contact Information", "Present"; otros que aparezcan)
+- [ ] Prueba de `jekyll-polyglot` en una rama aparte: build en verde, publicaciones, CV y buscador funcionando en `/` y en `/en/`, y tiempo de build anotado. Si falla, se usa la alternativa sin plugin (páginas en `/en/`)
+- [ ] El usuario aprueba el enfoque (y el cambio en `Gemfile` y `_config.yml`, si hay plugin) antes de pasarlo a `main`
+- [ ] Selector "Español / English" en el menú, en todas las páginas
+- [ ] La versión en español sigue en `/` sin cambios de contenido ni de rutas
 
 **Verificación:**
 
 - [ ] Build de CI en verde
-- [ ] Manual: la página CV ya no muestra títulos en inglés en la versión en español
+- [ ] Manual: el selector cambia de idioma en cada página y vuelve a la misma página en el otro idioma
 
-**Dependencias:** Punto de control final · **Archivos:** `_config.yml`, `Gemfile`, `_data/cv.yml` y los que indique el plugin · **Tamaño:** M
+**Dependencias:** Punto de control final · **Archivos:** `_config.yml`, `Gemfile`, `Gemfile.lock` y los que indique el enfoque · **Tamaño:** M
+
+### T14: Contenido en inglés
+
+**Descripción:** Traducir al inglés el contenido aprobado en español: bio e intereses, noticias, fichas y listas de proyectos, Docencia, Repositorios y CV (página y PDF).
+
+**Criterios de aceptación:**
+
+- [ ] Las 6 secciones tienen versión en inglés, traducida del texto en español aprobado, sin datos nuevos
+- [ ] Los títulos de las publicaciones quedan en su idioma original; los textos de la página de publicaciones, en inglés
+- [ ] CV en inglés: segundo archivo de RenderCV y su PDF, sin teléfono y sin correo en texto plano
+- [ ] El correo sigue protegido también en la versión en inglés
+
+**Verificación:**
+
+- [ ] Build de CI y "Render a CV" en verde
+- [ ] Manual: recorrido completo en inglés, en escritorio y a 375 px
+- [ ] Revisión del usuario del texto en inglés
+
+**Dependencias:** T13 · **Archivos:** páginas, `_news/`, `_projects/`, `_data/` (CV en inglés) según el enfoque de T13 · **Tamaño:** L
 
 ### Punto de control final
 
-- [ ] Los 8 criterios de éxito de la spec se cumplen
+- [ ] Los 9 criterios de éxito de la spec se cumplen
 - [ ] Aprobación del usuario

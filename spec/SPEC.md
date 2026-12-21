@@ -20,7 +20,7 @@ Al terminar, quien visite el sitio debe poder, en menos de un minuto: saber qui�
 
 ## Supuestos
 
-1. Idioma principal: español (Colombia), con `lang: es`. Los textos fijos del tema que no se traduzcan solos se dejan en inglés o se ajustan si es fácil.
+1. Idioma principal: español (Colombia), con `lang: es`. El sitio también se podrá leer en inglés (decisión 11), como tarea final. Los textos fijos del tema que no se traduzcan solos se tratan en T13.
 2. Se crea el repositorio nuevo con "Use this template" de al-folio (no fork), público, rama `main`, despliegue por GitHub Actions a la rama `gh-pages`.
 3. La versión de al-folio es la última estable (v1.2 a la fecha), con los gems fijados en el `Gemfile` tal como vienen.
 4. Vista local: Docker (`docker compose up`) sobre WSL2, que es lo que recomienda al-folio para Windows. Si Docker no está instalado, se valida con el build de GitHub Actions y se revisa el sitio publicado.
@@ -158,10 +158,11 @@ No hay código propio que probar con pruebas unitarias. La verificación es:
 6. El teléfono no aparece en ninguna página ni en el PDF del CV.
 7. El sitio se ve bien en móvil (ancho 375 px) y en tema oscuro.
 8. Los checks de la sección "Pruebas y verificación" pasan.
+9. El sitio se puede leer en inglés: hay un selector de idioma en el menú, las 6 secciones tienen versión en inglés y el CV en PDF existe también en inglés (decisión 11).
 
 ## Fuera de alcance (V2)
 
-- Versión en inglés del sitio: duplica el trabajo de contenido; primero se valida la versión en español.
+- (La versión en inglés pasó a V1 por decisión 11; se hace al final, en T13 y T14.)
 - Blog o artículos: requiere contenido que aún no existe.
 - Dominio propio (por ejemplo `julianquimbayo.co`): implica compra y DNS.
 - Citas automáticas de Google Scholar (`update-citations.yml`): necesita el perfil de Scholar y un token.
@@ -193,4 +194,8 @@ No hay código propio que probar con pruebas unitarias. La verificación es:
 
 8. **Publicaciones.** Se completan autores, DOI, páginas y venue con los registros de Crossref (IEEE Xplore, Springer, EDULEARN, CIE). Las dos de 2025 que no tenían venue son de AmITIC 2025 (IEEE). "Effect of Early Intervention… CS1" se publica con año **2025**, como en el CV, aunque Crossref la fecha en octubre de 2024.
 9. **Cargos actuales.** CUN: "Docente de tiempo completo, Especialización en Analítica de Datos y Especialización en Inteligencia de Negocio", desde agosto de 2026. Universidad Central: "Docente de Machine Learning, Maestría en Analítica de Datos". La certificación de idioma es **TOEFL ITP** (el CV dice IPT por error).
-10. **Textos fijos en inglés e idioma del sitio.** Los textos que la plantilla no traduce (por ejemplo "Experience", "Education", "Contact Information", "Present" en la página del CV) se dejan como están en V1. Al final, cuando el producto esté listo, se hace la tarea T13: traducirlos y dejar preparado el sitio para cambiar a inglés con un plugin de idiomas (por ejemplo `jekyll-polyglot` o el que recomiende al-folio v1). Esto adelanta parte de "Versión en inglés" de V2, pero solo la infraestructura y los textos fijos, no la traducción del contenido.
+10. **Textos fijos en inglés e idioma del sitio.** Los textos que la plantilla no traduce (por ejemplo "Experience", "Education", "Contact Information", "Present" en la página del CV) se dejan como están en V1. Al final, cuando el producto esté listo, se hace la tarea T13: traducirlos y dejar preparado el sitio para cambiar a inglés con un plugin de idiomas (por ejemplo `jekyll-polyglot` o el que recomiende al-folio v1). Ver decisión 11: la versión en inglés completa también entra.
+11. **Sitio también en inglés** (pedido del usuario, 2026-12-21). El sitio se podrá leer en español y en inglés. Se hace al final, con la versión en español publicada y aprobada:
+    - **T13, base bilingüe:** al-folio v1 no trae soporte de idiomas (en `al-org-dev` solo existe `al-rtl`). Se evalúa `jekyll-polyglot` en una rama aparte (compatibilidad con jekyll-scholar, al_folio_cv, al_search y el tiempo de build). Si no funciona bien, la alternativa sin plugin es publicar las páginas en inglés bajo `/en/` con un enlace "English / Español" en el menú. Agregar el plugin cambia `Gemfile` y `_config.yml`, así que se confirma con el usuario antes de hacerlo.
+    - **T14, contenido en inglés:** traducir la bio, las noticias, las fichas de proyectos, Docencia, Repositorios y el CV (página y PDF en inglés con un segundo archivo de RenderCV). La traducción sale del texto en español ya aprobado: no se agrega ningún dato nuevo. Los títulos de las publicaciones quedan en su idioma original.
+    - El español sigue siendo el idioma principal (raíz `/`).

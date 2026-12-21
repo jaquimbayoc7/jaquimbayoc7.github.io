@@ -72,11 +72,12 @@ Detalle, criterios de aceptación y verificación en [todo.md](todo.md).
 
 - [ ] T11: Limpieza del menú y del contenido de demostración
 - [ ] T12: Verificación final (Prettier, enlaces, Lighthouse, móvil, tema oscuro, cotejo con el CV)
-- [ ] T13: Textos fijos en español y base para cambiar a inglés con un plugin (al final, con el producto aprobado)
+- [ ] T13: Base bilingüe (español e inglés), selector de idioma y textos fijos (al final, con el producto aprobado)
+- [ ] T14: Contenido en inglés (bio, noticias, proyectos, docencia, repositorios, CV y PDF)
 
 ### Punto de control final
 
-- [ ] Se cumplen los 8 criterios de éxito de la spec
+- [ ] Se cumplen los 9 criterios de éxito de la spec
 
 ## Riesgos y mitigaciones
 
