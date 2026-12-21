@@ -1,2 +1,4 @@
 # Force LF line endings, needed for Docker to work on Windows
 *.sh text eol=lf
+# Overrides del tema: siempre LF, para que "al-folio upgrade audit" compare bien los hashes también en Windows
+_includes/** text eol=lf

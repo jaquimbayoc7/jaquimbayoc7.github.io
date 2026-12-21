@@ -15,8 +15,8 @@ Reglas que no cambian:
 - No se publican teléfono ni dirección. El correo va protegido contra bots.
 - Todo dato publicado se coteja contra el CV y la sección "Decisiones" de la spec. Nada se inventa.
 - Cada `git push` y cada cambio en la configuración de GitHub se confirma con el usuario.
-- No se tocan layouts, estilos ni versiones de gems del tema en V1. No se edita la rama `gh-pages`.
-- Idioma del sitio y de la documentación: español (Colombia).
+- No se tocan layouts, estilos ni versiones de gems del tema sin confirmarlo con el usuario. Los 4 overrides de `_includes/` (selector de idioma y CV bilingüe) ya están aprobados y registrados en `.al-folio-overrides.yml`; ver "Mantenimiento" en el README. No se edita la rama `gh-pages`.
+- Idioma del sitio y de la documentación: español (Colombia). El sitio también tiene versión en inglés en `/en/` (jekyll-polyglot): todo cambio de contenido en español se refleja en su traducción.
 
 Agent skills (plugin `agent-skills@addy-agent-skills`, instalado a nivel de usuario): `/build` para ejecutar las tareas de `tasks/todo.md`, frontend-ui-engineering y `/a11y` para revisar páginas, `/webperf` para Lighthouse en T12.
 

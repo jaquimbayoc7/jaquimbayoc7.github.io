@@ -66,6 +66,20 @@ npm ci
 npx prettier . --check
 ```
 
+## Mantenimiento
+
+**Actualizar contenido** (lo más común): edita los archivos de la tabla de arriba, revisa con `npx prettier . --check` y haz push. Si cambias algo en español, cambia también su traducción en inglés. Si cambias el CV, haz `git pull` después del push: el workflow sube los PDF con un commit propio.
+
+**Actualizar el tema** (al-folio v1 y sus gems):
+
+1. Sube la versión del gem en `Gemfile` (están fijadas con `=`), corre `bundle update <gem>` y haz commit del `Gemfile.lock`.
+2. Ejecuta `bundle exec al-folio upgrade audit` (también corre en CI con el workflow **Upgrade contract checks**). Si marca un override cambiado, revisa con `bundle exec al-folio upgrade overrides diff <ruta>`, repón el bloque "Override local" y acepta con `bundle exec al-folio upgrade overrides accept <ruta>`.
+3. Revisa el sitio en local (Docker) o en el build de CI antes de publicar.
+
+**Workflows que se dejaron:** Deploy site, Render a CV, Prettier (`prettier.yml`, `prettier-html.yml`), enlaces rotos (`broken-links.yml`, `broken-links-site.yml`), accesibilidad (`axe.yml`), CodeQL y Upgrade contract checks.
+
+**Lo que se quitó de la plantilla** (no hace falta para este sitio; se puede recuperar de [alshedivat/al-folio](https://github.com/alshedivat/al-folio) si algún día se necesita): pruebas y capturas visuales de la plantilla (`test/`, `readme_preview/`, `lighthouse_results/`), workflows de imagen Docker, releases, star history, TOCs y badge de Lighthouse, configuración para Copilot/Codex/Gemini/devcontainer, plantillas de issues y PR, catálogo de plugins y los datos de demostración de citas y coautores. El workflow de citas automáticas de Google Scholar (`update-citations.yml`) quedó para la V2; su script sigue en `bin/update_scholar_citations.py`.
+
 ## Datos personales
 
 - No se publican teléfono ni dirección. La carpeta `spec/insumos/` (CV original con teléfono) está en `.gitignore` y nunca se sube.
