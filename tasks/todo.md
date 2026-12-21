@@ -217,11 +217,12 @@ Reglas para todas las tareas:
 
 ### T11: Limpieza del menú y de la demo
 
-**Descripción:** Dejar el menú en el orden Sobre mí, Publicaciones, Proyectos, Docencia, Repositorios, CV. Ocultar o excluir blog, libros, dropdown y demás páginas de ejemplo. Revisar textos fijos que hayan quedado en inglés.
+**Descripción:** Dejar el menú en el orden Sobre mí, Publicaciones, Proyectos, Docencia, Repositorios, CV (desde la decisión 12: Sobre mí, Publicaciones, Proyectos, En curso, Experiencia, Docencia, Repositorios, CV). Ocultar o excluir blog, libros, dropdown y demás páginas de ejemplo. Revisar textos fijos que hayan quedado en inglés.
 
 **Criterios de aceptación:**
 
 - [x] El menú tiene exactamente las 6 secciones, en ese orden
+- [ ] Con la decisión 12 de la spec el menú pasa a 8 secciones: Sobre mí, Publicaciones, Proyectos, En curso, Experiencia, Docencia, Repositorios, CV (verificar en el sitio publicado)
 - [x] Una búsqueda en el sitio (ctrl+k) de "Einstein", "al-folio" o "lorem" no devuelve contenido de demostración
 - [x] `README.md` del repositorio describe el sitio y cómo actualizarlo
 
@@ -278,7 +279,7 @@ Reglas para todas las tareas:
 
 **Criterios de aceptación:**
 
-- [ ] Las 6 secciones tienen versión en inglés, traducida del texto en español aprobado, sin datos nuevos
+- [ ] Todas las secciones del menú (8) tienen versión en inglés, traducida del texto en español aprobado, sin datos nuevos
 - [ ] Los títulos de las publicaciones quedan en su idioma original; los textos de la página de publicaciones, en inglés
 - [ ] CV en inglés: segundo archivo de RenderCV y su PDF, sin teléfono y sin correo en texto plano
 - [ ] El correo sigue protegido también en la versión en inglés

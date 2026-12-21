@@ -151,14 +151,14 @@ No hay código propio que probar con pruebas unitarias. La verificación es:
 ## Criterios de éxito
 
 1. `https://jaquimbayoc7.github.io` responde con el nuevo sitio y el repositorio anterior ya no existe.
-2. El menú muestra: Sobre mí, Publicaciones, Proyectos, Docencia, Repositorios, CV. No queda ningún contenido de ejemplo de al-folio (nombre, publicaciones, noticias o proyectos de demo).
+2. El menú muestra: Sobre mí, Publicaciones, Proyectos, En curso, Experiencia, Docencia, Repositorios, CV (decisión 12). No queda ningún contenido de ejemplo de al-folio (nombre, publicaciones, noticias o proyectos de demo).
 3. Las 17 publicaciones del CV aparecen, agrupadas por año, con su DOI o enlace cuando lo tienen, y con el nombre de Julián resaltado.
 4. La página de CV muestra experiencia, educación, premios, certificaciones y servicio, y el botón de PDF descarga un archivo válido.
 5. La página de inicio tiene foto, bio, noticias y publicaciones seleccionadas, e iconos a Google Scholar, ORCID, ResearchGate, CvLAC, LinkedIn, GitHub y correo.
 6. El teléfono no aparece en ninguna página ni en el PDF del CV.
 7. El sitio se ve bien en móvil (ancho 375 px) y en tema oscuro.
 8. Los checks de la sección "Pruebas y verificación" pasan.
-9. El sitio se puede leer en inglés: hay un selector de idioma en el menú, las 6 secciones tienen versión en inglés y el CV en PDF existe también en inglés (decisión 11).
+9. El sitio se puede leer en inglés: hay un selector de idioma en el menú, todas las secciones del menú tienen versión en inglés y el CV en PDF existe también en inglés (decisión 11).
 
 ## Fuera de alcance (V2)
 
@@ -197,5 +197,8 @@ No hay código propio que probar con pruebas unitarias. La verificación es:
 10. **Textos fijos en inglés e idioma del sitio.** Los textos que la plantilla no traduce (por ejemplo "Experience", "Education", "Contact Information", "Present" en la página del CV) se dejan como están en V1. Al final, cuando el producto esté listo, se hace la tarea T13: traducirlos y dejar preparado el sitio para cambiar a inglés con un plugin de idiomas (por ejemplo `jekyll-polyglot` o el que recomiende al-folio v1). Ver decisión 11: la versión en inglés completa también entra.
 11. **Sitio también en inglés** (pedido del usuario, 2026-12-21). El sitio se podrá leer en español y en inglés. Se hace al final, con la versión en español publicada y aprobada:
     - **T13, base bilingüe:** al-folio v1 no trae soporte de idiomas (en `al-org-dev` solo existe `al-rtl`). Se evalúa `jekyll-polyglot` en una rama aparte (compatibilidad con jekyll-scholar, al_folio_cv, al_search y el tiempo de build). Si no funciona bien, la alternativa sin plugin es publicar las páginas en inglés bajo `/en/` con un enlace "English / Español" en el menú. Agregar el plugin cambia `Gemfile` y `_config.yml`, así que se confirma con el usuario antes de hacerlo.
-    - **T14, contenido en inglés:** traducir la bio, las noticias, las fichas de proyectos, Docencia, Repositorios y el CV (página y PDF en inglés con un segundo archivo de RenderCV). La traducción sale del texto en español ya aprobado: no se agrega ningún dato nuevo. Los títulos de las publicaciones quedan en su idioma original.
+    - **T14, contenido en inglés:** traducir la bio, las noticias, las fichas de proyectos, En curso, Experiencia, Docencia, Repositorios y el CV (página y PDF en inglés con un segundo archivo de RenderCV). La traducción sale del texto en español ya aprobado: no se agrega ningún dato nuevo. Los títulos de las publicaciones quedan en su idioma original.
     - El español sigue siendo el idioma principal (raíz `/`).
+12. **Dos secciones nuevas en el menú** (pedido del usuario, 2026-12-21). El menú pasa a 8 secciones: Sobre mí, Publicaciones, Proyectos, **En curso**, **Experiencia**, Docencia, Repositorios, CV.
+    - **En curso** (`/en-curso/`): CasBer AI, Califica AI, Conteo Niñez y AI Virtual Influencers, con la descripción que dio el usuario, más el proyecto del LLM para tutoría adaptativa (en curso según el CV). Sin fechas ni enlaces mientras el usuario no los dé. Mencionar CasBer AI como proyecto es contenido pedido por el usuario; la regla de no mezclar este proyecto con CasberAI se refiere al código y los repositorios, que siguen separados.
+    - **Experiencia** (`/experiencia/`): experiencia profesional en la industria con el texto que entregó el usuario (Q-Vision, UTEL, VidralCORD y CORHUILA como científico de datos). Ese texto reemplaza al del CV en PDF para esos cargos: agrega VidralCORD (febrero de 2018 – febrero de 2020) y el reconocimiento "Mejor Profesional BI 2023" (Q-Vision), y cambia cargos y cifras de Q-Vision y UTEL. `_data/cv.yml` se actualizó igual, para que la página y el CV digan lo mismo.

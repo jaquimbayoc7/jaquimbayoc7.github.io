@@ -4,7 +4,7 @@ permalink: /repositories/
 title: Repositorios
 description: Código abierto de mis proyectos de investigación, docencia y analítica de datos.
 nav: true
-nav_order: 4
+nav_order: 6
 ---
 
 {% if site.data.repositories.github_users %}
