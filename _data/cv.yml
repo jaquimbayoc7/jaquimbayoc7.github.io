@@ -1,8 +1,8 @@
 # CV en formato RenderCV (https://docs.rendercv.com). Fuente: CV de diciembre de 2026 y la sección "Decisiones" de spec/SPEC.md.
 # No agregar teléfono ni dirección personal (campos phone y location del encabezado).
 # Tampoco el correo: la página CV lo mostraría en texto plano, sin la protección contra bots (protect_email).
-# Las claves "Experience" y "Education" quedan en inglés porque la plantilla (gem al_folio_cv) solo da formato
-# de experiencia y educación a secciones con esos nombres; el resto usa entradas de una línea o viñetas.
+# Las secciones "Experiencia" y "Educación" reciben el formato de experiencia y educación gracias al override
+# _includes/cv/render.liquid (T13); los textos fijos de la página salen de _data/cv_labels.yml.
 cv:
   name: Julián A. Quimbayo
   headline: Docente de Maestría | Deep Learning e Inteligencia Artificial
@@ -31,7 +31,7 @@ cv:
           servicios en la nube (AWS, Azure, Google Cloud), con integración de CRISP-DM y Scrum en el diseño curricular. Perfil
           investigador con publicaciones en PLoS ONE e IEEE.
 
-    Experience:
+    Experiencia:
       - company: Universidad Central
         position: Docente de Machine Learning, Maestría en Analítica de Datos
         location: Bogotá, Colombia (virtual)
@@ -118,7 +118,7 @@ cv:
           - Lideré el proyecto ganador de la Convocatoria 808 de Minciencias en alianza con la Universidad de los Andes, desarrollando soluciones de análisis de datos de impacto nacional.
           - Desarrollé un sistema de monitoreo en tiempo real con visualizaciones interactivas para el seguimiento de indicadores de desempeño operacional.
 
-    Education:
+    Educación:
       - institution: UNADE
         area: Inteligencia Artificial y Ética en Algoritmia Aplicada
         degree: Doctorado

@@ -132,7 +132,7 @@
                 {% capture lang_href %}{{ site.baseurl }}{% if lang != site.default_lang %}/{{ lang }}{% endif %}{{ lang_path }}{% endcapture %}
                 <!-- Language switch -->
                 <li class="nav-item">
-                  <a class="nav-link" {% static_href %}href="{{ lang_href }}"{% endstatic_href %} hreflang="{{ lang }}" lang="{{ lang }}">
+                  <a class="nav-link" {% static_href %} href="{{ lang_href }}" {% endstatic_href %} hreflang="{{ lang }}" lang="{{ lang }}">
                     {%- if lang == 'en' -%}English{%- else -%}Español{%- endif -%}
                   </a>
                 </li>
