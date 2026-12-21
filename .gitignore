@@ -19,3 +19,6 @@ vendor
 # Python bytecode from bin/ helper scripts
 __pycache__/
 *.pyc
+
+# Insumos privados del sitio (el CV original trae el teléfono): nunca se suben
+spec/insumos/

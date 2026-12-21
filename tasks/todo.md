@@ -1,0 +1,217 @@
+# Tareas: Sitio académico personal (V1)
+
+Spec: [spec/SPEC.md](../spec/SPEC.md) · Plan: [plan.md](plan.md)
+
+Reglas para todas las tareas:
+- Antes de cada commit, revisar `git status`: `spec/insumos/` no debe aparecer.
+- Cada `git push` y cada cambio en la configuración de GitHub se confirma con el usuario.
+- Todo dato publicado se coteja contra el CV (`spec/insumos/CV_Julian_Quimbayo.pdf`) y las decisiones de la spec.
+
+---
+
+## Fase 1: Base
+
+### T1: Verificar herramientas y respaldar el repositorio actual
+
+**Descripción:** Comprobar git, `gh` (sesión iniciada y permiso `delete_repo`) y Docker/WSL2. Guardar una copia completa del `jaquimbayoc7.github.io` actual fuera del proyecto.
+
+**Criterios de aceptación:**
+- [x] Queda anotado qué herramientas hay: git, `gh` con sesión, Docker con WSL2 (sí o no)
+- [x] Existe `C:\Users\jaqui\OneDrive\Documentos\GitHub\_respaldos\jaquimbayoc7.github.io-2022.git` (con `git clone --mirror`)
+- [ ] `gh auth status` muestra el permiso `delete_repo` (pendiente: lo ejecuta el usuario, ver registro)
+
+**Verificación:**
+- [x] `git -C <respaldo> log --oneline | head` muestra el historial del repositorio viejo
+
+**Registro (2026-12-21):**
+- git 2.56.0; `gh` 2.101.0 con sesión de `jaquimbayoc7`, permisos `gist`, `read:org`, `repo`, `workflow`. **Falta `delete_repo`.**
+- Docker 29.10.2 instalado, con WSL2 (distribución `docker-desktop`), pero Docker Desktop no estaba abierto: hay que iniciarlo para la vista local.
+- Ruby no está instalado. Node v24.22.1 (sirve para `npx prettier`).
+- Respaldo: `git clone --mirror` con 20 commits, rama `main`, último `d5beefe Add files via upload`; `git fsck` sin errores.
+- Para cerrar T1, el usuario ejecuta en su terminal: `gh auth refresh -h github.com -s delete_repo` (abre el navegador).
+
+**Dependencias:** ninguna · **Archivos:** ninguno del proyecto · **Tamaño:** XS
+
+### T2: Eliminar el repositorio viejo, crear el nuevo y conectar la carpeta local
+
+**Descripción:** Con la confirmación del usuario: borrar `jaquimbayoc7/jaquimbayoc7.github.io`, crear el nuevo desde la plantilla (`gh repo create jaquimbayoc7.github.io --template alshedivat/al-folio --public`) y traer `main` a esta carpeta sin tocar `spec/`, `tasks/` ni `CLAUDE.md`.
+
+**Criterios de aceptación:**
+- [ ] El repositorio nuevo existe en GitHub, creado desde al-folio, y el viejo ya no
+- [ ] La carpeta local tiene `origin` apuntando al repositorio nuevo y la rama `main` con los archivos de la plantilla
+- [ ] `.gitignore` incluye `spec/insumos/`
+
+**Verificación:**
+- [ ] `gh repo view jaquimbayoc7/jaquimbayoc7.github.io --json templateRepository` muestra al-folio
+- [ ] `git status` no lista `spec/insumos/`
+
+**Dependencias:** T1 · **Archivos:** `.gitignore` · **Tamaño:** S
+
+### T3: Configuración base y primer despliegue
+
+**Descripción:** Ajustar `_config.yml` y desplegar todavía con la demo, para probar el flujo completo de publicación.
+
+**Criterios de aceptación:**
+- [ ] `_config.yml`: `first_name: Julián`, `middle_name: A.`, `last_name: Quimbayo`, `description`, `footer_text`, `keywords`, `lang: es`, `url: https://jaquimbayoc7.github.io`, `baseurl:` vacío, `scholar.first_name`/`last_name` con todas las variantes del nombre, y `spec`, `tasks`, `CLAUDE.md` en `exclude`
+- [ ] En GitHub: Actions habilitadas, permisos "Read and write", y Pages desde la rama `gh-pages`
+- [ ] El sitio responde en `https://jaquimbayoc7.github.io` con el nombre nuevo en el encabezado
+
+**Verificación:**
+- [ ] `gh run list --workflow "Deploy site" --limit 1` termina en `success`
+- [ ] Manual: abrir el sitio y ver el nombre; las rutas `/spec/` y `/tasks/` dan 404
+
+**Dependencias:** T2 · **Archivos:** `_config.yml` · **Tamaño:** XS
+
+### Punto de control 1
+- [ ] Sitio publicado con la demo y el workflow en verde
+- [ ] Revisión con el usuario antes de seguir
+
+---
+
+## Fase 2: Contenido
+
+### T4: Página de inicio
+
+**Descripción:** Bio en primera persona a partir del perfil del CV, foto profesional, cargo actual (U. Central y CUN), intereses de investigación y redes.
+
+**Criterios de aceptación:**
+- [ ] `_pages/about.md` con subtítulo (cargo e instituciones), bio de 2 o 3 párrafos e intereses, sin datos que no estén en el CV
+- [ ] `assets/img/prof_pic.jpg` es la foto entregada
+- [ ] `_data/socials.yml` con Scholar, ORCID, ResearchGate, CvLAC, LinkedIn, GitHub y correo (protegido); sin teléfono
+
+**Verificación:**
+- [ ] Build de CI en verde
+- [ ] Manual: los 7 iconos abren el perfil correcto; el correo no aparece en texto plano en el HTML
+
+**Dependencias:** T3 · **Archivos:** `_pages/about.md`, `_data/socials.yml`, `assets/img/prof_pic.jpg` · **Tamaño:** S
+
+### T5: Noticias
+
+**Descripción:** Reemplazar las noticias de demostración por 5 a 8 reales del CV (docencia en U. Central y CUN en 2026, inicio del doctorado, publicaciones en ICAI 2025, maestría en Univalle, premios).
+
+**Criterios de aceptación:**
+- [ ] `_news/` solo contiene noticias reales, con fechas del CV
+- [ ] La página de inicio muestra las más recientes
+
+**Verificación:**
+- [ ] Manual: ninguna noticia de demostración en el inicio
+
+**Dependencias:** T4 · **Archivos:** `_news/*.md` · **Tamaño:** S
+
+### T6: Publicaciones
+
+**Descripción:** Pasar las 17 publicaciones del CV a BibTeX y marcar 4 a 6 como seleccionadas para el inicio.
+
+**Criterios de aceptación:**
+- [ ] `_bibliography/papers.bib` tiene las 17 entradas y ninguna de la demo, con `doi` cuando el CV lo da y `abbr` (PLoS ONE, IEEE, Springer, EDULEARN, etc.)
+- [ ] El nombre de Julián aparece resaltado en todas las entradas
+- [ ] `_pages/publications.md` en español; el inicio muestra las seleccionadas
+
+**Verificación:**
+- [ ] Build de CI en verde (sin errores de BibTeX)
+- [ ] Manual: 17 entradas agrupadas por año; cada DOI abre la publicación correcta en doi.org
+
+**Dependencias:** T3 · **Archivos:** `_bibliography/papers.bib`, `_pages/publications.md` · **Tamaño:** M
+
+### T7: CV con PDF
+
+**Descripción:** CV completo en RenderCV con experiencia (CORHUILA docencia 2020–2026), educación, premios, certificaciones, idiomas, servicio como evaluador y creación de programas. PDF generado por el workflow.
+
+**Criterios de aceptación:**
+- [ ] `_data/cv.yml` con todas las secciones; `_pages/cv.md` con `cv_format: rendercv` y `cv_pdf`; `assets/json/resume.json` eliminado
+- [ ] El workflow `render-cv.yml` genera el PDF y el botón lo descarga
+- [ ] Ni la página ni el PDF contienen el teléfono
+
+**Verificación:**
+- [ ] `gh run list --workflow render-cv.yml --limit 1` en `success`
+- [ ] Manual: descargar el PDF y buscar "315" y "+57": sin resultados
+
+**Dependencias:** T3 · **Archivos:** `_data/cv.yml`, `_pages/cv.md`, `assets/json/resume.json` · **Tamaño:** M
+
+### Punto de control 2
+- [ ] Inicio, noticias, publicaciones y CV con contenido real
+- [ ] Revisión del usuario (bio, voz, publicaciones seleccionadas)
+
+### T8: Proyectos
+
+**Descripción:** Página de proyectos en tarjetas: 6 a 8 fichas destacadas (por ejemplo LLM para tutoría en Python, Tiny ML piscícola, modelo de ensamble de discapacidad, predicción de deserción, BiteApp, Health Access Bridge) y una lista del resto de proyectos, registros de software e innovaciones.
+
+**Criterios de aceptación:**
+- [ ] `_projects/` solo tiene fichas reales con título, descripción, fechas y tipo del CV
+- [ ] `_pages/projects.md` en español, con categorías (investigación, software registrado, innovación)
+- [ ] Ninguna imagen de demostración
+
+**Verificación:**
+- [ ] Manual: cada tarjeta abre su ficha; los enlaces a GitHub de proyectos que tienen repositorio funcionan
+
+**Dependencias:** T3 · **Archivos:** `_projects/*.md`, `_pages/projects.md` · **Tamaño:** M
+
+### T9: Docencia
+
+**Descripción:** Página de docencia: U. Central (Machine Learning, Proyecto de Intervención 2), CUN (5 cursos), CORHUILA (pregrado y especializaciones, 2020–2026), coordinación de especializaciones y creación de programas ante el MEN.
+
+**Criterios de aceptación:**
+- [ ] `_pages/teaching.md` con las secciones por institución y fechas del CV corregidas
+- [ ] Aparece en el menú como "Docencia"
+
+**Verificación:**
+- [ ] Manual: fechas cotejadas con la sección "Decisiones" de la spec
+
+**Dependencias:** T3 · **Archivos:** `_pages/teaching.md` · **Tamaño:** S
+
+### T10: Repositorios
+
+**Descripción:** Página de repositorios con las estadísticas de GitHub de `jaquimbayoc7` y los 8 repositorios elegidos en la spec.
+
+**Criterios de aceptación:**
+- [ ] `_data/repositories.yml` con el usuario `jaquimbayoc7` y los 8 repositorios
+- [ ] La página aparece en el menú como "Repositorios"
+
+**Verificación:**
+- [ ] Manual: las tarjetas cargan y cada una enlaza a su repositorio
+
+**Dependencias:** T3 · **Archivos:** `_data/repositories.yml`, `_pages/repositories.md` · **Tamaño:** XS
+
+### Punto de control 3
+- [ ] Todas las secciones con contenido real
+- [ ] Revisión del usuario de proyectos, docencia y repositorios
+
+---
+
+## Fase 3: Cierre
+
+### T11: Limpieza del menú y de la demo
+
+**Descripción:** Dejar el menú en el orden Sobre mí, Publicaciones, Proyectos, Docencia, Repositorios, CV. Ocultar o excluir blog, libros, dropdown y demás páginas de ejemplo. Revisar textos fijos que hayan quedado en inglés.
+
+**Criterios de aceptación:**
+- [ ] El menú tiene exactamente las 6 secciones, en ese orden
+- [ ] Una búsqueda en el sitio (ctrl+k) de "Einstein", "al-folio" o "lorem" no devuelve contenido de demostración
+- [ ] `README.md` del repositorio describe el sitio y cómo actualizarlo
+
+**Verificación:**
+- [ ] Manual: recorrido completo del menú en escritorio y en móvil
+
+**Dependencias:** T4–T10 · **Archivos:** `_pages/*.md` (frontmatter `nav`), `_config.yml`, `README.md` · **Tamaño:** M
+
+### T12: Verificación final
+
+**Descripción:** Pasar todos los checks de la spec y cotejar el contenido.
+
+**Criterios de aceptación:**
+- [ ] Workflows de Prettier y de enlaces rotos (lychee) en verde
+- [ ] Lighthouse del inicio: Rendimiento ≥ 85, Accesibilidad ≥ 90, Buenas prácticas ≥ 90, SEO ≥ 90
+- [ ] Se ve bien a 375 px de ancho y en tema oscuro
+- [ ] Ninguna página contiene el teléfono
+- [ ] El estado de los 8 criterios de éxito de la spec anotado en este archivo
+
+**Verificación:**
+- [ ] `npx prettier . --check` sin cambios pendientes
+- [ ] `gh run list --limit 5` sin fallos
+- [ ] Informe de Lighthouse guardado en el registro de la tarea
+
+**Dependencias:** T11 · **Archivos:** los que haya que corregir · **Tamaño:** S
+
+### Punto de control final
+- [ ] Los 8 criterios de éxito de la spec se cumplen
+- [ ] Aprobación del usuario
