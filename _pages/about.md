@@ -1,17 +1,14 @@
 ---
 layout: about
-title: about
+title: Sobre mí
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Docente de la Maestría en Analítica de Datos, Universidad Central · Docente de Especializaciones, CUN
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+  more_info: # no se publica dirección ni teléfono
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -22,13 +19,22 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
+  enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Soy docente de posgrado en modalidad virtual, con más de 10 años de experiencia en educación superior. Enseño Machine Learning y Proyecto de Intervención 2 en la Maestría en Analítica de Datos de la Universidad Central, y cursos de big data, estadística, bodegas de datos e inteligencia de negocio en las Especializaciones en Analítica de Datos e Inteligencia de Negocio de la CUN. Antes fui docente, investigador y coordinador de especializaciones en la Corporación Universitaria del Huila (CORHUILA), donde participé en la creación de programas ante el Ministerio de Educación Nacional.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+Actualmente curso el Doctorado en Inteligencia Artificial y Ética en Algoritmia Aplicada en UNADE y la Maestría en Computación para el Desarrollo de Aplicaciones Inteligentes en la Universidad del Valle. Tengo más de 5 años de experiencia en la industria como científico de datos y líder técnico de Business Intelligence, en proyectos de machine learning, NLP y analítica avanzada para los sectores financiero, retail, asegurador y piscícola. Esa experiencia me permite llevar al aula casos reales de aplicación de modelos computacionales a problemas del sector productivo.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+Mi investigación aplica machine learning a la educación y al sector piscícola, y la he publicado en PLoS ONE, en congresos IEEE y en Springer. También soy evaluador de artículos para Frontiers y para eventos IEEE.
+
+**Intereses de investigación**
+
+- Machine learning aplicado a la educación: predicción del rendimiento académico y del riesgo de deserción.
+- Minería de datos educativa y analítica del aprendizaje en cursos de programación.
+- Modelos de predicción de variables fisicoquímicas del agua para la piscicultura.
+- Deep learning, NLP y modelos de lenguaje (LLM) para tutoría adaptativa.
+- Modelos híbridos y de ensamble para el análisis de barreras en personas con discapacidad.
+- Inteligencia artificial y ética en algoritmia aplicada.
