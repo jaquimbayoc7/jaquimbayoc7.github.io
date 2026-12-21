@@ -60,7 +60,7 @@ Detalle, criterios de aceptación y verificación en [todo.md](todo.md).
 
 - [ ] Inicio, publicaciones y CV con contenido real, sin teléfono, revisados por el usuario
 
-- [ ] T8: Proyectos
+- [x] T8: Proyectos
 - [x] T9: Docencia
 - [x] T10: Repositorios
 
@@ -70,8 +70,8 @@ Detalle, criterios de aceptación y verificación en [todo.md](todo.md).
 
 ### Fase 3: Cierre
 
-- [ ] T11: Limpieza del menú y del contenido de demostración
-- [ ] T12: Verificación final (Prettier, enlaces, Lighthouse, móvil, tema oscuro, cotejo con el CV)
+- [x] T11: Limpieza del menú y del contenido de demostración
+- [x] T12: Verificación final (Prettier, enlaces, Lighthouse, móvil, tema oscuro, cotejo con el CV)
 - [ ] T13: Base bilingüe (español e inglés), selector de idioma y textos fijos (al final, con el producto aprobado)
 - [ ] T14: Contenido en inglés (bio, noticias, proyectos, docencia, repositorios, CV y PDF)
 

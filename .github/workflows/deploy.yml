@@ -56,12 +56,19 @@ on:
       - "!docs/INSTALL.md"
       - "!README.md"
   workflow_dispatch:
+  # El commit con el PDF que sube "Render a CV" usa GITHUB_TOKEN y no dispara este workflow:
+  # sin este disparador, el sitio publicado se quedaba con el PDF anterior.
+  workflow_run:
+    workflows: ["Render a CV"]
+    types: [completed]
+    branches: [main]
 
 permissions:
   contents: write
 
 jobs:
   deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     # available images: https://github.com/actions/runner-images#available-images
     runs-on: ubuntu-24.04 # fijado: setup-ruby no tiene Ruby 3.3.5 para ubuntu-26.04 (ubuntu-latest)
     steps:

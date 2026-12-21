@@ -228,7 +228,7 @@ Reglas para todas las tareas:
 
 **Verificación:**
 
-- [ ] Manual: recorrido completo del menú en escritorio y en móvil
+- [x] Recorrido del menú en escritorio y a 375 px (automatizado con Playwright, ver T12)
 
 **Dependencias:** T4–T10 · **Archivos:** `_pages/*.md` (frontmatter `nav`), `_config.yml`, `README.md` · **Tamaño:** M
 
@@ -240,19 +240,42 @@ Reglas para todas las tareas:
 
 **Criterios de aceptación:**
 
-- [ ] Workflows de Prettier y de enlaces rotos (lychee) en verde
-- [ ] Lighthouse del inicio: Rendimiento ≥ 85, Accesibilidad ≥ 90, Buenas prácticas ≥ 90, SEO ≥ 90
-- [ ] Se ve bien a 375 px de ancho y en tema oscuro
-- [ ] Ninguna página contiene el teléfono
-- [ ] El estado de los 9 criterios de éxito de la spec anotado en este archivo
+- [x] Workflows de Prettier y de enlaces rotos (lychee) en verde
+- [x] Lighthouse del inicio: Rendimiento ≥ 85, Accesibilidad ≥ 90, Buenas prácticas ≥ 90, SEO ≥ 90
+- [x] Se ve bien a 375 px de ancho y en tema oscuro
+- [x] Ninguna página contiene el teléfono
+- [x] El estado de los 9 criterios de éxito de la spec anotado en este archivo
 
 **Verificación:**
 
-- [ ] `npx prettier . --check` sin cambios pendientes
-- [ ] `gh run list --limit 5` sin fallos
-- [ ] Informe de Lighthouse guardado en el registro de la tarea
+- [x] `npx prettier . --check` sin cambios pendientes
+- [x] `gh run list --limit 5` sin fallos
+- [x] Informe de Lighthouse guardado en el registro de la tarea
 
 **Dependencias:** T11 · **Archivos:** los que haya que corregir · **Tamaño:** S
+
+**Registro (2026-12-21):**
+
+- Workflows del último push en verde: Deploy site, Render a CV, Prettier, CodeQL, Upgrade contract checks, Check for broken links on site (lychee) y pages-build-deployment. `npx prettier . --check` sin cambios.
+- Lighthouse 12 del inicio publicado (Edge headless):
+  - Móvil: Rendimiento 94, Accesibilidad 92, Buenas prácticas 96, SEO 100.
+  - Escritorio: Rendimiento 100, Accesibilidad 92, Buenas prácticas 100, SEO 100.
+  - Avisos que vienen del tema (V1 no toca estilos): contraste del texto gris "N more authors" (3,84:1) y enlaces del pie sin subrayado. La foto se sirve en 400 px para 382 px en pantalla.
+- 375 px, tema claro y oscuro, en las 8 páginas: ninguna se desborda a lo ancho (`scrollWidth` = `clientWidth`) y el tema oscuro se aplica en todas. La tabla de Proyectos queda en un contenedor `table-responsive` con desplazamiento propio (27 px de más).
+- Sin teléfono, sin correo en texto plano ni `mailto:` y sin rutas de `spec/` o `tasks/` en las 8 páginas, `search-data.js`, `feed.xml` y `sitemap.xml`.
+- Hallazgo: el commit del PDF que hace "Render a CV" no disparaba Deploy site, así que el PDF publicado quedaba atrasado un cambio. Se agregó a `deploy.yml` un disparador `workflow_run` tras "Render a CV" exitoso (pendiente de push).
+
+**Criterios de éxito de la spec:**
+
+1. Sitio nuevo en línea y repositorio anterior eliminado: cumple.
+2. Menú de 8 secciones (decisión 12) y sin contenido de demostración: cumple.
+3. 17 publicaciones por año, con DOI y nombre resaltado: cumple.
+4. CV con todas las secciones y PDF válido: cumple; el PDF publicado se actualiza con el push del arreglo de `deploy.yml`.
+5. Inicio con foto, bio, noticias, seleccionadas e íconos (Scholar, ORCID, ResearchGate, CvLAC, LinkedIn, GitHub): cumple. El correo va como enlace protegido en el texto, no como ícono (ver T4).
+6. Sin teléfono en páginas ni PDF: cumple.
+7. Bien a 375 px y en tema oscuro: cumple.
+8. Checks de "Pruebas y verificación": cumplen.
+9. Versión en inglés: pendiente (T13 y T14).
 
 ### T13: Base bilingüe (español e inglés) y textos fijos
 
