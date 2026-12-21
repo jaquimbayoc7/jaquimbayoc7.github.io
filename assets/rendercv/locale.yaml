@@ -1,3 +1,4 @@
 # for more options, see https://docs.rendercv.com/user_guide/yaml_input_structure/locale/
+# "spanish" carga los meses, "presente" y "DEGREE en AREA" en español desde el locale incluido en RenderCV.
 locale:
-  language: english
+  language: spanish

@@ -1,189 +1,202 @@
+# CV en formato RenderCV (https://docs.rendercv.com). Fuente: CV de diciembre de 2026 y la sección "Decisiones" de spec/SPEC.md.
+# No agregar teléfono ni dirección personal (campos phone y location del encabezado).
+# Tampoco el correo: la página CV lo mostraría en texto plano, sin la protección contra bots (protect_email).
+# Las claves "Experience" y "Education" quedan en inglés porque la plantilla (gem al_folio_cv) solo da formato
+# de experiencia y educación a secciones con esos nombres; el resto usa entradas de una línea o viñetas.
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
+  name: Julián A. Quimbayo
+  headline: Docente de Maestría | Deep Learning e Inteligencia Artificial
+  website: https://jaquimbayoc7.github.io
   social_networks:
-    - network: X
-      username: AlbertEinstein
-    - network: GitHub
-      username: example
     - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: julian-quimbayo-castro-11707463
+    - network: GitHub
+      username: jaquimbayoc7
+    - network: ORCID
+      username: 0000-0001-6846-9997
+    - network: Google Scholar
+      username: h9e36C4AAAAJ
+    - network: ResearchGate
+      username: Julian-Quimbayo-Castro
 
   sections:
-    Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
-        highlights:
-          - Description 1.
-          - Description 2.
-
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
+    Perfil:
+      - bullet: >-
+          Docente de posgrado en modalidad virtual y coordinador académico con más de 10 años de experiencia en educación superior.
+          Actualmente soy docente de Machine Learning y Proyecto de Intervención en la Maestría en Analítica de Datos de la
+          Universidad Central y de las Especializaciones en Analítica de Datos e Inteligencia de Negocio de la CUN, y doctorando en
+          Inteligencia Artificial y Ética en Algoritmia Aplicada (UNADE). Aporto más de 5 años de experiencia en la industria como
+          científico de datos y líder técnico de Business Intelligence, con proyectos de machine learning, NLP y analítica avanzada
+          para los sectores financiero, retail, asegurador y piscícola. Dominio técnico en Python, R, TensorFlow, Scikit-learn y
+          servicios en la nube (AWS, Azure, Google Cloud), con integración de CRISP-DM y Scrum en el diseño curricular. Perfil
+          investigador con publicaciones en PLoS ONE e IEEE.
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: Universidad Central
+        position: Docente, Maestría en Analítica de Datos
+        location: Bogotá, Colombia (virtual)
+        start_date: 2026-09
+        end_date: present
+        summary: Docencia en modalidad virtual en la Maestría en Analítica de Datos con los cursos de Machine Learning y Proyecto de Intervención 2.
         highlights:
-          - Relativity
-          - Description 2.
+          - "Machine Learning: aprendizaje supervisado y no supervisado, evaluación y puesta en producción de modelos con Python, aplicados a casos reales de la industria."
+          - "Proyecto de Intervención 2: tutoría de proyectos aplicados de analítica en organizaciones, desde la formulación del problema hasta el diseño metodológico, con encuentros sincrónicos."
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: CUN - Corporación Unificada Nacional
+        position: Docente, Especialización en Analítica de Datos y Especialización en Inteligencia de Negocio
+        location: Virtual
+        start_date: 2026-08
+        end_date: present
+        summary: Docencia en modalidad virtual en programas de posgrado, orientada a la aplicación de datos, estadística e inteligencia de negocio a problemas reales de las organizaciones.
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Cursos a cargo: Herramientas de Big Data, Aplicaciones de Inteligencia de Negocios, Estadística para Analítica de Datos, Bodegas de Datos y Bases de Datos."
+          - Diseño de guías interactivas, laboratorios prácticos, casos de estudio y evaluaciones en el aula virtual (Moodle), con acompañamiento sincrónico y asincrónico a los estudiantes.
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+      - company: Corporación Universitaria del Huila - CORHUILA
+        position: Coordinador de Especializaciones
+        location: Neiva, Colombia
+        start_date: 2024-04
+        end_date: 2024-08
+        summary: Lideré la construcción de los nueve documentos ante el Ministerio de Educación Nacional para la creación de los programas de Especialización en Big Data y Analítica de Datos e Ingeniería de Software (híbrido).
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - Planificación, organización y supervisión de los programas académicos de especialización, asegurando el cumplimiento de los estándares de calidad institucional y las normativas vigentes.
+          - Coordinación y acompañamiento al cuerpo docente, facilitando la comunicación y el desarrollo de actividades académicas y administrativas.
+          - Gestión de procesos de admisión, matrícula y seguimiento académico de los estudiantes, brindando orientación y apoyo durante su formación.
 
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
-
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
-
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
+      - company: Corporación Universitaria del Huila - CORHUILA
+        position: Docente e Investigador
+        location: Neiva, Colombia
+        start_date: 2020
+        end_date: 2026-08
+        summary: Dos veces mejor docente, en 2020 y 2021, por la labor desarrollada con los estudiantes.
         highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+          - Docente de tiempo completo en el programa de pregrado en Ingeniería de Sistemas, con asignaturas de programación web, minería de datos, inteligencia artificial y aplicaciones con IA, entre otras.
+          - Docente en la Especialización en Hidroinformática (análisis y procesamiento de datos) y en la Especialización en Big Data y Analítica de Datos (Arquitecturas de Datos Masivos).
 
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - company: Q-Vision Technologies
+        position: Líder Técnico de Business Intelligence
+        location: Bogotá, Colombia
+        start_date: 2023-01
+        end_date: 2024-02
+        summary: Lideré proyectos de analítica avanzada y machine learning para clientes de los sectores financiero, retail y asegurador, con soluciones end-to-end en AWS y Azure, siguiendo marcos de gobierno de datos DAMA y estándares de calidad ISO 8000.
+        highlights:
+          - Implementé modelos predictivos para segmentación de clientes con 85 % de precisión, mejorando la retención en 30 %.
+          - Desarrollé análisis de sentimiento con NLP en la nube, procesando más de 1 millón de comentarios mensuales.
+          - Diseñé arquitecturas escalables en AWS y Azure con estándares ISO 8000 para datos no estructurados.
+          - Implementé gobierno de datos DAMA, mejorando la calidad de los datos en 75 %.
 
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - company: UTEL Universidad
+        position: Coordinador de Data Science
+        location: Ciudad de México, México
+        start_date: 2022-02
+        end_date: 2022-06
+        summary: Lideré el equipo de ciencia de datos, desarrollando soluciones end-to-end y supervisando la implementación de modelos de machine learning en la nube.
+        highlights:
+          - Implementé modelos de ML con Python y R (Scikit-learn, TensorFlow), mejorando la precisión en 40 %.
+          - Desarrollé arquitecturas en AWS para procesamiento en tiempo real, optimizando el rendimiento en 60 %.
+          - Diseñé dashboards en Power BI y Tableau, reduciendo el tiempo de análisis en 50 %.
+          - Lideré proyectos de datos con metodologías ágiles, cumpliendo el 95 % de los plazos establecidos.
+
+      - company: Corporación Universitaria del Huila - CORHUILA
+        position: Científico de Datos
+        location: Neiva, Colombia
+        start_date: 2019-01
+        end_date: 2021-01
+        summary: Desarrollé soluciones de análisis predictivo para el sector piscícola, con modelos de machine learning y forecasting para variables fisicoquímicas del agua.
+        highlights:
+          - Desarrollé modelos de forecasting para piscicultura con 70 % de precisión.
+          - Creé una librería para la predicción de variables críticas en ventanas de 7 días.
+          - Integré modelos de ML con software para monitoreo en tiempo real.
+          - Lideré el proyecto premiado con la Universidad de los Andes en tecnologías piscícolas de bajo costo (Convocatoria 808 de Minciencias).
+
+    Education:
+      - institution: UNADE
+        area: Inteligencia Artificial y Ética en Algoritmia Aplicada
+        degree: Doctorado
+        location: Modalidad virtual
+        start_date: 2026-11
+        end_date: present
+
+      - institution: Universidad del Valle
+        area: Computación para el Desarrollo de Aplicaciones Inteligentes
+        degree: Maestría
+        location: Cali, Colombia
+        start_date: 2025-08
+        end_date: present
+
+      - institution: Universidad de Viña del Mar
+        area: Administración de Empresas, énfasis en Gerencia de Proyectos
+        degree: MBA
+        location: Viña del Mar, Chile
+        start_date: 2013-03
+        end_date: 2015-03
+        highlights:
+          - Título convalidado ante el Ministerio de Educación Nacional (MEN).
+
+      - institution: Universidad del Tolima
+        area: Sistemas, Tecnologías de la Información y Comunicaciones (TIC)
+        degree: Ingeniería
+        location: Ibagué, Colombia
+        date: 2011-10
+
+    Premios:
+      - label: Premio Diosa de la Sabiduría (2020)
+        details: Mejor docente investigador del año 2020. Neiva, Colombia.
+      - label: Premio Diosa de la Sabiduría (2021)
+        details: Mejor docente del año 2021. Neiva, Colombia.
+
+    Certificaciones:
+      - label: Cloud y AI
+        details: >-
+          Academy Accreditation - Generative AI Fundamentals (Databricks, ene. 2025 - ene. 2027); Development and Basic Concepts of
+          Cloud Computing (Huawei, dic. 2024); Google Cloud Computing Foundations, serie completa (Google, mar.-nov. 2024); AWS
+          Academy Graduate, Cloud & ML Foundations (AWS, nov. 2022).
+      - label: Data Science
+        details: >-
+          Artificial Intelligence & Data Fundamentals (IBM, jul.-ago. 2024); Supervised Machine Learning (DeepLearning.AI, ene.
+          2024); Machine Learning Engineer (Educative, sep. 2022); Data Science Foundations Series (IBM, jul.-ago. 2021).
+      - label: Gobierno de datos
+        details: >-
+          Alation Data Governance Advocate (Alation, dic. 2023 - dic. 2026); Alation Data Steward (Alation, dic. 2023 - dic.
+          2026); Alation User Brilliance Badge (Alation, nov. 2023 - nov. 2026).
+      - label: Metodologías ágiles
+        details: >-
+          Scrum Fundamentals Certified, SFC (SCRUMstudy, ago. 2023); Enterprise Design Thinking Co-Creator & Practitioner (IBM,
+          ago. 2021).
+
+    Idiomas:
+      - label: Inglés
+        details: B1, TOEFL IPT (British Council, mar. 2026 - mar. 2028); B2, EF SET English Certificate, 59/100 (EF SET, ago. 2021).
+
+    Servicio como evaluador:
+      - label: Frontiers (revista internacional Q1)
+        details: 2024 - presente. Evaluación de artículos científicos en inteligencia artificial y machine learning.
+      - label: Eventos IEEE ACDSA, ICECET e ICECCME
+        details: 2025 - presente. Evaluación de artículos científicos.
+      - label: Revistas y capítulos de libro
+        details: Evaluación de artículos científicos en tecnologías de la información y la comunicación, específicamente inteligencia artificial y machine learning.
+
+    Creación de programas:
+      - label: Ingeniería de Software (virtual e híbrida)
+        details: jun. 2024 - ago. 2024. Elaboración de los documentos maestros de las nueve condiciones, anexos y presentación ante el MEN.
+      - label: Especialización en Big Data y Analítica de Datos
+        details: jun. 2023 - ago. 2023. Elaboración de los documentos maestros de las nueve condiciones, anexos y presentación ante el MEN.
+
+    Habilidades:
+      - bullet: Diseño, entrenamiento y evaluación de redes neuronales y modelos de deep learning con Python y TensorFlow, aplicados a predicción, NLP y modelos de lenguaje (LLM) en problemas reales del sector productivo y educativo.
+      - bullet: Desarrollo avanzado en Python y R con Pandas, Scikit-learn, TensorFlow y bibliotecas de NLP (NLTK, spaCy) para modelos predictivos y procesamiento de lenguaje natural.
+      - bullet: Experiencia en AWS (S3, Lambda, Redshift, Lake Formation, SageMaker, Glue Jobs) y Azure para procesamiento de big data y pipelines de análisis de texto.
+      - bullet: Creación de dashboards y visualizaciones en Power BI y Tableau para comunicar hallazgos y resultados de análisis.
+      - bullet: Implementación end-to-end de modelos de ML y NLP, incluidos análisis de sentimiento y modelado de tópicos, con integración a sistemas existentes.
+
+    Publicaciones:
+      - bullet: "Zambrano AF, Giraldo LF, Quimbayo J, Medina B, Castillo E (2021). Machine learning for manually-measured water quality prediction in fish farming. PLoS ONE 16(8): e0256380. [doi:10.1371/journal.pone.0256380](https://doi.org/10.1371/journal.pone.0256380)"
+      - bullet: "Medina JD, Arias A, Triana JM, Giraldo LF, Segura-Quijano F, Gonzalez-Mancera A, et al. (2022). Open-source low-cost design of a buoy for remote water quality monitoring in fish farming. PLoS ONE 17(6): e0270202. [doi:10.1371/journal.pone.0270202](https://doi.org/10.1371/journal.pone.0270202)"
+      - bullet: "Lista completa, con artículos en IEEE (AmITIC), Springer (ICAI) y otras revistas, en [jaquimbayoc7.github.io/publications](https://jaquimbayoc7.github.io/publications/)."
+
+# RenderCV solo aplica los archivos de diseño e idioma si se declaran aquí, en el YAML principal:
+# el workflow render-cv.yml pasa --settings, pero RenderCV no lee design/locale desde ese archivo.
+settings:
+  render_command:
+    design: ../assets/rendercv/design.yaml
+    locale: ../assets/rendercv/locale.yaml
