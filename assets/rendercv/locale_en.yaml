@@ -1,0 +1,4 @@
+# for more options, see https://docs.rendercv.com/user_guide/yaml_input_structure/locale/
+# Locale for the English CV (_data/en/cv.yml): months, "present" and "DEGREE in AREA" in English.
+locale:
+  language: english
