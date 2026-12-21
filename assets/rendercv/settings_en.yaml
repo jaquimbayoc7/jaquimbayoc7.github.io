@@ -1,0 +1,18 @@
+# for details on settings, see https://docs.rendercv.com/user_guide/yaml_input_structure/settings/
+# Settings for the English CV (_data/en/cv.yml); same as settings.yaml but with the _en output names.
+settings:
+  render_command:
+    # Paths must be relative to _data/en/cv.yml
+    design: ../../assets/rendercv/design.yaml
+    locale: ../../assets/rendercv/locale_en.yaml
+    typst_path: ../../assets/rendercv/rendercv_output/Julian_Quimbayo_CV_en.typ
+    pdf_path: ../../assets/rendercv/rendercv_output/Julian_Quimbayo_CV_en.pdf
+    markdown_path: ../../assets/rendercv/rendercv_output/Julian_Quimbayo_CV_en.md
+    html_path: ../../assets/rendercv/rendercv_output/Julian_Quimbayo_CV_en.html
+    png_path: ../../assets/rendercv/rendercv_output/Julian_Quimbayo_CV_en.png
+    dont_generate_markdown: true
+    dont_generate_html: true
+    dont_generate_typst: false # typst generation is required for pdf output
+    dont_generate_pdf: false
+    dont_generate_png: true
+  bold_keywords: []

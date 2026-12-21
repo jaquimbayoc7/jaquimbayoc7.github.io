@@ -1,0 +1,214 @@
+# English CV in RenderCV format (https://docs.rendercv.com). Translation of _data/cv.yml (Spanish): same data, nothing added or removed.
+# With jekyll-polyglot, this file replaces site.data.cv on the /en/ site.
+# No phone, personal address or email (phone, location and email fields of the header), same as the Spanish CV.
+# Section names: "Experience" and "Education" get the special format in _includes/cv/render.liquid. The other names avoid
+# "Awards", "Skills", "Languages" and "Publications" on purpose: the theme renders those with its own includes, which expect
+# other fields (title, name, keywords...) and would show empty entries for the label/details and bullet entries used here.
+cv:
+  name: Julián A. Quimbayo
+  headline: Master's Lecturer | Deep Learning and Artificial Intelligence
+  website: https://jaquimbayoc7.github.io
+  social_networks:
+    - network: LinkedIn
+      username: julian-quimbayo-castro-11707463
+    - network: GitHub
+      username: jaquimbayoc7
+    - network: ORCID
+      username: 0000-0001-6846-9997
+    - network: Google Scholar
+      username: h9e36C4AAAAJ
+    - network: ResearchGate
+      username: Julian-Quimbayo-Castro
+
+  sections:
+    Profile:
+      - bullet: >-
+          Online graduate lecturer and academic coordinator with more than 10 years of experience in higher education.
+          I currently teach Machine Learning and Intervention Project in the Master's in Data Analytics at Universidad Central
+          and in the Specializations in Data Analytics and Business Intelligence at CUN, and I am a PhD candidate in
+          Artificial Intelligence and Ethics in Applied Algorithmics (UNADE). I bring more than 5 years of industry experience as a
+          data scientist and Business Intelligence technical lead, with machine learning, NLP and advanced analytics projects
+          for the financial, retail, insurance and fish farming sectors. Technical expertise in Python, R, TensorFlow, Scikit-learn
+          and cloud services (AWS, Azure, Google Cloud), integrating CRISP-DM and Scrum into curriculum design. Research profile
+          with publications in PLoS ONE and IEEE.
+
+    Experience:
+      - company: Universidad Central
+        position: Machine Learning Lecturer, Master's in Data Analytics
+        location: Bogotá, Colombia (online)
+        start_date: 2026-09
+        end_date: present
+        summary: Online teaching in the Master's in Data Analytics, with the Machine Learning and Intervention Project 2 courses.
+        highlights:
+          - "Machine Learning: supervised and unsupervised learning, model evaluation and deployment with Python, applied to real industry cases."
+          - "Intervention Project 2: supervision of applied analytics projects in organizations, from problem formulation to methodological design, with synchronous sessions."
+
+      - company: CUN - Corporación Unificada Nacional
+        position: Full-time Lecturer, Specialization in Data Analytics and Specialization in Business Intelligence
+        location: Online
+        start_date: 2026-08
+        end_date: present
+        summary: Online teaching in graduate programs, focused on applying data, statistics and business intelligence to real organizational problems.
+        highlights:
+          - "Courses taught: Big Data Tools, Business Intelligence Applications, Statistics for Data Analytics, Data Warehouses and Databases."
+          - Design of interactive guides, hands-on labs, case studies and assessments in the virtual classroom (Moodle), with synchronous and asynchronous student support.
+
+      - company: Corporación Universitaria del Huila - CORHUILA
+        position: Specializations Coordinator
+        location: Neiva, Colombia
+        start_date: 2024-04
+        end_date: 2024-08
+        summary: Led the preparation of the nine documents submitted to the Colombian Ministry of National Education for the creation of the Specialization programs in Big Data and Data Analytics and in Software Engineering (hybrid).
+        highlights:
+          - Planning, organization and supervision of the specialization programs, ensuring compliance with institutional quality standards and current regulations.
+          - Coordination and support of the faculty, facilitating communication and the development of academic and administrative activities.
+          - Management of student admission, enrollment and academic follow-up processes, providing guidance and support throughout their studies.
+
+      - company: Corporación Universitaria del Huila - CORHUILA
+        position: Lecturer and Researcher
+        location: Neiva, Colombia
+        start_date: 2020
+        end_date: 2026-08
+        summary: Named best lecturer twice, in 2020 and 2021, for the work carried out with students.
+        highlights:
+          - Full-time lecturer in the undergraduate Systems Engineering program, with courses in web programming, data mining, artificial intelligence and AI applications, among others.
+          - Lecturer in the Specialization in Hydroinformatics (data analysis and processing) and in the Specialization in Big Data and Data Analytics (Massive Data Architectures).
+
+      - company: Q-Vision Technologies
+        position: Business Intelligence Technical Lead · Financial, University and Insurance Sectors
+        location: Bogotá, Colombia
+        start_date: 2023-01
+        end_date: 2024-02
+        summary: Responsible for the full lifecycle of BI solutions for high-profile financial services clients, from gathering business requirements to production deployment and support.
+        highlights:
+          - Designed and built executive dashboards in Power BI and Tableau with advanced DAX models, reducing analysis time for executives and business stakeholders by 50%.
+          - Implemented customer segmentation models (K-Means clustering) for retail clients, increasing customer retention by 30% through data-driven loyalty campaigns.
+          - Managed and optimized ETL pipelines on AWS (S3, Glue, Redshift, Athena) and Azure Data Factory, ensuring data availability and quality under DAMA/ISO 8000 governance frameworks.
+          - Translated business requirements into dimensional data models and sales-by-channel reports, acting as a bridge between business areas and technical teams.
+          - Recognized as Best BI Professional of 2023 by Q-Vision Technologies management.
+
+      - company: UTEL Universidad
+        position: Institutional Analytics & Business Intelligence Coordinator
+        location: Mexico City, Mexico (remote)
+        start_date: 2022-02
+        end_date: 2022-06
+        summary: Led the data team generating insights on academic and operational performance, with dashboards for executive decision-making.
+        highlights:
+          - Implemented an end-to-end BI solution in Power BI and Tableau to track academic and operational KPIs, reducing results analysis time by 50%.
+          - Improved query performance and dashboard load times by 60% by restructuring the data model (star schema) and applying AWS best practices.
+          - Managed data projects under Scrum, meeting 95% of delivery milestones.
+
+      - company: VidralCORD S.A.S
+        position: Data Scientist – Data Consulting (freelance)
+        location: Neiva, Colombia
+        start_date: 2018-02
+        end_date: 2020-02
+        summary: Independent consulting in data analysis and predictive model development for organizations in the productive and service sectors.
+        highlights:
+          - Built forecasting models with 70% accuracy to predict critical business variables, integrating them into monitoring and decision-making systems.
+          - Developed dashboards to track management indicators with interactive visualizations for private-sector clients.
+
+      - company: Corporación Universitaria del Huila - CORHUILA
+        position: Data Scientist – Applied Research
+        location: Neiva, Colombia
+        start_date: 2019-01
+        end_date: 2021-01
+        summary: Analysis of complex data and construction of predictive models in projects funded by Minciencias, developing advanced skills in statistical analysis and indicator design.
+        highlights:
+          - Built forecasting and classification models to predict critical variables, integrating them into institutional monitoring and decision-making systems.
+          - Led the winning project of Minciencias Call 808 in partnership with Universidad de los Andes, developing data analysis solutions with national impact.
+          - Developed a real-time monitoring system with interactive visualizations to track operational performance indicators.
+
+    Education:
+      - institution: UNADE
+        area: Artificial Intelligence and Ethics in Applied Algorithmics
+        degree: PhD
+        location: Online
+        start_date: 2026-11
+        end_date: present
+
+      - institution: Universidad del Valle
+        area: Computing for the Development of Intelligent Applications
+        degree: Master's
+        location: Cali, Colombia
+        start_date: 2025-08
+        end_date: present
+
+      - institution: Universidad de Viña del Mar
+        area: Business Administration, emphasis in Project Management
+        degree: MBA
+        location: Viña del Mar, Chile
+        start_date: 2013-03
+        end_date: 2015-03
+        highlights:
+          - Degree recognized by the Colombian Ministry of National Education (MEN).
+
+      - institution: Universidad del Tolima
+        area: Systems, Information and Communication Technologies (ICT)
+        degree: B.Eng.
+        location: Ibagué, Colombia
+        date: 2011-10
+
+    Honors:
+      - label: Diosa de la Sabiduría Award (Goddess of Wisdom Award) (2020)
+        details: Best research lecturer of 2020. Neiva, Colombia.
+      - label: Diosa de la Sabiduría Award (Goddess of Wisdom Award) (2021)
+        details: Best lecturer of 2021. Neiva, Colombia.
+      - label: Best BI Professional (2023)
+        details: Recognition from Q-Vision Technologies management. Bogotá, Colombia.
+
+    Certifications:
+      - label: Cloud and AI
+        details: >-
+          Academy Accreditation - Generative AI Fundamentals (Databricks, Jan 2025 - Jan 2027); Development and Basic Concepts of
+          Cloud Computing (Huawei, Dec 2024); Google Cloud Computing Foundations, complete series (Google, Mar-Nov 2024); AWS
+          Academy Graduate, Cloud & ML Foundations (AWS, Nov 2022).
+      - label: Data Science
+        details: >-
+          Artificial Intelligence & Data Fundamentals (IBM, Jul-Aug 2024); Supervised Machine Learning (DeepLearning.AI, Jan
+          2024); Machine Learning Engineer (Educative, Sep 2022); Data Science Foundations Series (IBM, Jul-Aug 2021).
+      - label: Data governance
+        details: >-
+          Alation Data Governance Advocate (Alation, Dec 2023 - Dec 2026); Alation Data Steward (Alation, Dec 2023 - Dec
+          2026); Alation User Brilliance Badge (Alation, Nov 2023 - Nov 2026).
+      - label: Agile methodologies
+        details: >-
+          Scrum Fundamentals Certified, SFC (SCRUMstudy, Aug 2023); Enterprise Design Thinking Co-Creator & Practitioner (IBM,
+          Aug 2021).
+
+    Language Proficiency:
+      - label: English
+        details: B1, TOEFL ITP (British Council, Mar 2026 - Mar 2028); B2, EF SET English Certificate, 59/100 (EF SET, Aug 2021).
+
+    Reviewer Service:
+      - label: Frontiers (international Q1 journal)
+        details: 2024 - present. Peer review of scientific articles on artificial intelligence and machine learning.
+      - label: IEEE ACDSA, ICECET and ICECCME conferences
+        details: 2025 - present. Peer review of scientific articles.
+      - label: Journals and book chapters
+        details: Peer review of scientific articles on information and communication technologies, specifically artificial intelligence and machine learning.
+
+    Program Development:
+      - label: Software Engineering (online and hybrid)
+        details: Jun 2024 - Aug 2024. Preparation of the master documents for the nine quality conditions, annexes and submission to the MEN.
+      - label: Specialization in Big Data and Data Analytics
+        details: Jun 2023 - Aug 2023. Preparation of the master documents for the nine quality conditions, annexes and submission to the MEN.
+
+    Technical Skills:
+      - bullet: Design, training and evaluation of neural networks and deep learning models with Python and TensorFlow, applied to prediction, NLP and large language models (LLMs) in real problems of the productive and education sectors.
+      - bullet: Advanced development in Python and R with Pandas, Scikit-learn, TensorFlow and NLP libraries (NLTK, spaCy) for predictive models and natural language processing.
+      - bullet: Experience with AWS (S3, Lambda, Redshift, Lake Formation, SageMaker, Glue Jobs) and Azure for big data processing and text analysis pipelines.
+      - bullet: Creation of dashboards and visualizations in Power BI and Tableau to communicate findings and analysis results.
+      - bullet: End-to-end implementation of ML and NLP models, including sentiment analysis and topic modeling, integrated with existing systems.
+
+    Selected Publications:
+      - bullet: "Zambrano AF, Giraldo LF, Quimbayo J, Medina B, Castillo E (2021). Machine learning for manually-measured water quality prediction in fish farming. PLoS ONE 16(8): e0256380. [doi:10.1371/journal.pone.0256380](https://doi.org/10.1371/journal.pone.0256380)"
+      - bullet: "Medina JD, Arias A, Triana JM, Giraldo LF, Segura-Quijano F, Gonzalez-Mancera A, et al. (2022). Open-source low-cost design of a buoy for remote water quality monitoring in fish farming. PLoS ONE 17(6): e0270202. [doi:10.1371/journal.pone.0270202](https://doi.org/10.1371/journal.pone.0270202)"
+      - bullet: "Full list, with articles in IEEE (AmITIC), Springer (ICAI) and other journals, at [jaquimbayoc7.github.io/en/publications](https://jaquimbayoc7.github.io/en/publications/)."
+
+# RenderCV only applies the design and locale files when they are declared here, in the main YAML.
+# The workflow render-cv.yml renders this file with assets/rendercv/settings_en.yaml (English PDF name).
+settings:
+  render_command:
+    design: ../../assets/rendercv/design.yaml
+    locale: ../../assets/rendercv/locale_en.yaml

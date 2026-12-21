@@ -6,9 +6,12 @@ on:
       - master
     paths:
       - "_data/cv.yml"
+      - "_data/en/cv.yml"
       - "assets/rendercv/design.yaml"
       - "assets/rendercv/locale.yaml"
       - "assets/rendercv/settings.yaml"
+      - "assets/rendercv/locale_en.yaml"
+      - "assets/rendercv/settings_en.yaml"
   workflow_call:
   workflow_dispatch:
 permissions:
@@ -43,6 +46,8 @@ jobs:
             exit 1
           fi
           rendercv render $cv_file --settings $settings
+          # English CV (jekyll-polyglot /en/ site): same design, English locale and Julian_Quimbayo_CV_en.pdf
+          rendercv render _data/en/cv.yml --settings $rendercv_dir/settings_en.yaml
           rm assets/rendercv/rendercv_output/*.typ
       - name: Upload rendercv_output as an artifact
         uses: actions/upload-artifact@v7

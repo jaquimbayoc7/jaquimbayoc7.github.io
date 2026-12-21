@@ -1,7 +1,7 @@
 {% comment %}
   Override local de al_folio_cv 1.0.2 (T13, aprobado por el usuario el 2026-12-21).
   Cambios: textos fijos desde _data/cv_labels.yml según site.active_lang (jekyll-polyglot; en /en/,
-  polyglot fusiona _data/en/ sobre site.data, así que site.data.cv ya es el CV en inglés),
+  el CV en inglés se toma de site.data.en.cv),
   secciones "Experiencia"/"Educación" reconocidas.
   Al actualizar al_folio_cv, volver a copiar la plantilla del gem y reponer estos cambios.
 {% endcomment %}
@@ -64,6 +64,13 @@
         {% comment %} RenderCV format {% endcomment %}
         {% assign cv = site.data.cv.cv %}
         {% assign cv_lang = site.active_lang | default: site.default_lang | default: 'es' %}
+        {% comment %}
+          En /en/ polyglot fusiona _data/en/cv.yml sobre site.data.cv y suma las secciones de los dos idiomas:
+          se toma el CV del idioma activo directamente.
+        {% endcomment %}
+        {% if cv_lang != site.default_lang and site.data[cv_lang].cv.cv %}
+          {% assign cv = site.data[cv_lang].cv.cv %}
+        {% endif %}
         {% assign L = site.data.cv_labels[cv_lang] | default: site.data.cv_labels.es %}
 
         <!-- Header/Contact Information -->

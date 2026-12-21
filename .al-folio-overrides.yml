@@ -7,25 +7,25 @@ overrides:
     upstream_path: templates/cv/education.liquid
     upstream_sha256: f618efe3bc4caeab8f8f6efaae8386d658d4eb6995ebeb32855e173da37f8d2a
     local_sha256: 99a9fe28990ab12ee610aa105977394e2e71008b57064fad5bdd2b26de630bed
-    acknowledged_at: '2026-12-21'
+    acknowledged_at: "2026-12-21"
   _includes/cv/experience.liquid:
     owner: al_folio_cv
     gem_version: 1.0.2
     upstream_path: templates/cv/experience.liquid
     upstream_sha256: 901c87d2e97fea8a679d811e83893267b10eec6ae65b34aee95d8948c5c56c2a
     local_sha256: 9f51b3e63364e103c66a6387e571a35277b8217d165a833f5df0be2d81d390f7
-    acknowledged_at: '2026-12-21'
+    acknowledged_at: "2026-12-21"
   _includes/cv/render.liquid:
     owner: al_folio_cv
     gem_version: 1.0.2
     upstream_path: templates/cv/render.liquid
     upstream_sha256: eaff444ab8d7407008e422ecc4be3c56c586fe2397951d54dbfb6aef7fc2eac0
-    local_sha256: 2ad57c312f60868daa0fa215f437124507fe555080ac761e126feca2d606c30b
-    acknowledged_at: '2026-12-21'
+    local_sha256: 4ea16b64d3962f181594bc0478a6dde4ec82173ba9ec030688850adc703d1053
+    acknowledged_at: "2026-12-21"
   _includes/header.liquid:
     owner: al_folio_core
     gem_version: 1.0.15
     upstream_path: _includes/header.liquid
     upstream_sha256: c8663513baded68d9fa5fbe4d6363a976535bbe201efe5138243d0ff03101058
     local_sha256: c4eb7e768aa0b8a1e3e583c22a2411d13348d3e3f5a0aeb8b12259f55c097e44
-    acknowledged_at: '2026-12-21'
+    acknowledged_at: "2026-12-21"
