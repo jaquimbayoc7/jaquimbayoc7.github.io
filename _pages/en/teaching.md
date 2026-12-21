@@ -10,7 +10,7 @@ lang: en
 
 ## Universidad Central
 
-**Machine Learning Lecturer, Master's in Data Analytics** · Bogotá (online) · September 2026 – present
+**Machine Learning Professor, Master's in Data Analytics** · Bogotá (online) · September 2026 – present
 
 Online teaching in the Master's in Data Analytics.
 
@@ -19,7 +19,7 @@ Online teaching in the Master's in Data Analytics.
 
 ## CUN – Corporación Unificada Nacional
 
-**Full-time Lecturer, Specialization in Data Analytics and Specialization in Business Intelligence** · online · August 2026 – present
+**Full-Time Professor, Specialization in Data Analytics and Specialization in Business Intelligence** · online · August 2026 – present
 
 Online teaching in graduate programs, focused on applying data, statistics and business intelligence to real organizational problems.
 
@@ -28,12 +28,12 @@ Online teaching in graduate programs, focused on applying data, statistics and b
 
 ## Corporación Universitaria del Huila – CORHUILA
 
-**Lecturer and Researcher** · Neiva · 2020 – 2026
+**Professor and Researcher** · Neiva · 2020 – 2026
 
 - **Undergraduate program in Systems Engineering** (full-time): web programming, data mining, artificial intelligence and AI applications, among other courses.
 - **Specialization in Hydroinformatics:** data analysis and processing.
 - **Specialization in Big Data and Data Analytics:** Massive Data Architectures.
-- Premio Diosa de la Sabiduría Award (Goddess of Wisdom Award): best lecturer-researcher of 2020 and best lecturer of 2021.
+- Premio Diosa de la Sabiduría Award (Goddess of Wisdom Award): best professor-researcher of 2020 and best professor of 2021.
 
 **Coordinator of Specialization Programs** · Neiva · April – August 2024
 

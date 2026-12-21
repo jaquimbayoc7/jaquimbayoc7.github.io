@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Machine Learning lecturer, Master's in Data Analytics, Universidad Central · Full-time lecturer, Specializations in Data Analytics and Business Intelligence, CUN
+subtitle: Machine Learning Professor, Master's in Data Analytics, Universidad Central · Full-Time Professor, Specializations in Data Analytics and Business Intelligence, CUN
 lang: en
 
 profile:
@@ -25,7 +25,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an online graduate lecturer with more than 10 years of experience in higher education. I teach Machine Learning and Intervention Project 2 in the Master's in Data Analytics at Universidad Central and, as a full-time lecturer, courses in big data, statistics, data warehousing, and business intelligence in the Specializations in Data Analytics and Business Intelligence at CUN. Previously, I was a lecturer, researcher, and coordinator of specializations at Corporación Universitaria del Huila (CORHUILA), where I took part in creating academic programs before the Colombian Ministry of National Education (MEN).
+I am an online graduate professor with more than 10 years of experience in higher education. I teach Machine Learning and Intervention Project 2 in the Master's in Data Analytics at Universidad Central and, as a full-time professor, courses in big data, statistics, data warehousing, and business intelligence in the Specializations in Data Analytics and Business Intelligence at CUN. Previously, I was a professor, researcher, and coordinator of specializations at Corporación Universitaria del Huila (CORHUILA), where I took part in creating academic programs before the Colombian Ministry of National Education (MEN).
 
 I am currently pursuing a PhD in Artificial Intelligence and Ethics in Applied Algorithmics at UNADE and a Master's in Computing for the Development of Intelligent Applications at Universidad del Valle. I have more than 5 years of industry experience as a data scientist and Business Intelligence technical lead, working on machine learning, NLP, and advanced analytics projects in the financial, retail, insurance, and fish farming sectors. This experience allows me to bring real-world cases into the classroom, applying computational models to problems in the productive sector.
 

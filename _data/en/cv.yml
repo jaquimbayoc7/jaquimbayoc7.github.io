@@ -6,7 +6,7 @@
 # other fields (title, name, keywords...) and would show empty entries for the label/details and bullet entries used here.
 cv:
   name: Julián A. Quimbayo
-  headline: Master's Lecturer | Deep Learning and Artificial Intelligence
+  headline: Master's Program Professor | Deep Learning and Artificial Intelligence
   website: https://jaquimbayoc7.github.io
   social_networks:
     - network: LinkedIn
@@ -23,7 +23,7 @@ cv:
   sections:
     Profile:
       - bullet: >-
-          Online graduate lecturer and academic coordinator with more than 10 years of experience in higher education.
+          Online graduate professor and academic coordinator with more than 10 years of experience in higher education.
           I currently teach Machine Learning and Intervention Project in the Master's in Data Analytics at Universidad Central
           and in the Specializations in Data Analytics and Business Intelligence at CUN, and I am a PhD candidate in
           Artificial Intelligence and Ethics in Applied Algorithmics (UNADE). I bring more than 5 years of industry experience as a
@@ -34,7 +34,7 @@ cv:
 
     Experience:
       - company: Universidad Central
-        position: Machine Learning Lecturer, Master's in Data Analytics
+        position: Machine Learning Professor, Master's in Data Analytics
         location: Bogotá, Colombia (online)
         start_date: 2026-09
         end_date: present
@@ -44,7 +44,7 @@ cv:
           - "Intervention Project 2: supervision of applied analytics projects in organizations, from problem formulation to methodological design, with synchronous sessions."
 
       - company: CUN - Corporación Unificada Nacional
-        position: Full-time Lecturer, Specialization in Data Analytics and Specialization in Business Intelligence
+        position: Full-Time Professor, Specialization in Data Analytics and Specialization in Business Intelligence
         location: Online
         start_date: 2026-08
         end_date: present
@@ -65,14 +65,14 @@ cv:
           - Management of student admission, enrollment and academic follow-up processes, providing guidance and support throughout their studies.
 
       - company: Corporación Universitaria del Huila - CORHUILA
-        position: Lecturer and Researcher
+        position: Professor and Researcher
         location: Neiva, Colombia
         start_date: 2020
         end_date: 2026-08
-        summary: Named best lecturer twice, in 2020 and 2021, for the work carried out with students.
+        summary: Named best professor twice, in 2020 and 2021, for the work carried out with students.
         highlights:
-          - Full-time lecturer in the undergraduate Systems Engineering program, with courses in web programming, data mining, artificial intelligence and AI applications, among others.
-          - Lecturer in the Specialization in Hydroinformatics (data analysis and processing) and in the Specialization in Big Data and Data Analytics (Massive Data Architectures).
+          - Full-Time Professor in the undergraduate Systems Engineering program, with courses in web programming, data mining, artificial intelligence and AI applications, among others.
+          - Professor in the Specialization in Hydroinformatics (data analysis and processing) and in the Specialization in Big Data and Data Analytics (Massive Data Architectures).
 
       - company: Q-Vision Technologies
         position: Business Intelligence Technical Lead · Financial, University and Insurance Sectors
@@ -151,9 +151,9 @@ cv:
 
     Honors:
       - label: Diosa de la Sabiduría Award (Goddess of Wisdom Award) (2020)
-        details: Best research lecturer of 2020. Neiva, Colombia.
+        details: Best research professor of 2020. Neiva, Colombia.
       - label: Diosa de la Sabiduría Award (Goddess of Wisdom Award) (2021)
-        details: Best lecturer of 2021. Neiva, Colombia.
+        details: Best professor of 2021. Neiva, Colombia.
       - label: Best BI Professional (2023)
         details: Recognition from Q-Vision Technologies management. Bogotá, Colombia.
 

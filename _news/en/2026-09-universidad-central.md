@@ -7,4 +7,4 @@ lang: en
 permalink: /news/2026-09-universidad-central/
 ---
 
-I joined the Master's in Data Analytics at Universidad Central as a lecturer, teaching the Machine Learning and Intervention Project 2 courses.
+I joined the Master's in Data Analytics at Universidad Central as a professor, teaching the Machine Learning and Intervention Project 2 courses.

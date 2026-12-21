@@ -91,7 +91,7 @@ Full list of the 14 projects, from most recent to oldest.
 ## Software registrations
 
 - [Health Access Bridge-Backend Predictive API]({{ '/projects/health-access-bridge/' | relative_url }}). Colombia, 2025.
-- **UH Sistema Académico.** Colombia, 2024. Authors: Julián Andrés Quimbayo Castro, Álvaro Hernán Alarcón López, Cindy Liliana Vargas Duque and Edisney García Perdomo. Web platform for academic management: users (lecturers and students), courses, activities and assessments, with a permissions and roles system, automatic backups, security protocols and support for multiple simultaneous users.
+- **UH Sistema Académico.** Colombia, 2024. Authors: Julián Andrés Quimbayo Castro, Álvaro Hernán Alarcón López, Cindy Liliana Vargas Duque and Edisney García Perdomo. Web platform for academic management: users (professors and students), courses, activities and assessments, with a permissions and roles system, automatic backups, security protocols and support for multiple simultaneous users.
 - [Multiplatform information system for monitoring and predicting physicochemical water variables in fish farming processes in southern Huila]({{ '/projects/sistema-multiplataforma-piscicola/' | relative_url }}). Colombia, 2022.
 - [BITEAPP]({{ '/projects/biteapp/' | relative_url }}). Colombia, contract/registration 280.
 
