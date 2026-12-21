@@ -318,4 +318,4 @@ Reglas para todas las tareas:
 ### Punto de control final
 
 - [ ] Los 9 criterios de éxito de la spec se cumplen
-- [ ] Aprobación del usuario
+- [x] Aprobación del usuario del sitio en español (2026-12-21)
