@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://jaquimbayoc7.github.io/sitemap.xml
