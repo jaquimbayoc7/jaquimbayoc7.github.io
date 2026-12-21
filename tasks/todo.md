@@ -221,8 +221,8 @@ Reglas para todas las tareas:
 
 **Criterios de aceptación:**
 
-- [ ] El menú tiene exactamente las 6 secciones, en ese orden
-- [ ] Una búsqueda en el sitio (ctrl+k) de "Einstein", "al-folio" o "lorem" no devuelve contenido de demostración
+- [x] El menú tiene exactamente las 6 secciones, en ese orden
+- [x] Una búsqueda en el sitio (ctrl+k) de "Einstein", "al-folio" o "lorem" no devuelve contenido de demostración
 - [x] `README.md` del repositorio describe el sitio y cómo actualizarlo
 
 **Verificación:**
@@ -230,6 +230,8 @@ Reglas para todas las tareas:
 - [ ] Manual: recorrido completo del menú en escritorio y en móvil
 
 **Dependencias:** T4–T10 · **Archivos:** `_pages/*.md` (frontmatter `nav`), `_config.yml`, `README.md` · **Tamaño:** M
+
+**Registro (2026-12-21):** en el sitio publicado el menú es Sobre mí, Publicaciones, Proyectos, Docencia, Repositorios, CV; `/blog/`, `/people/`, `/books/` y `/plugins/` dan 404. El índice del buscador (`search-data.js`) no tiene contenido de la demo: "al-folio" solo aparece en el crédito del pie y "medium" en el script `medium-zoom`. El correo ya no aparece en ningún HTML ni en el buscador; en el inicio sale como enlace protegido (`al-email-protect`). Falta el recorrido manual en móvil.
 
 ### T12: Verificación final
 
