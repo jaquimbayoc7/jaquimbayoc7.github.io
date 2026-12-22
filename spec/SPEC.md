@@ -163,6 +163,7 @@ No hay código propio que probar con pruebas unitarias. La verificación es:
 ## Fuera de alcance (V2)
 
 - (La versión en inglés pasó a V1 por decisión 11; se hace al final, en T13 y T14.)
+- Punto de control con el estado y los pendientes: [tasks/v2.md](../tasks/v2.md).
 - Blog o artículos: requiere contenido que aún no existe.
 - Dominio propio (por ejemplo `julianquimbayo.co`): implica compra y DNS.
 - Citas automáticas de Google Scholar (`update-citations.yml`): necesita el perfil de Scholar y un token.

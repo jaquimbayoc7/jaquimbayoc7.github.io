@@ -334,3 +334,7 @@ Reglas para todas las tareas:
 ## Limpieza (2026-12-21)
 
 A pedido del usuario se quitó todo lo que solo sirve para mantener la plantilla al-folio (pruebas visuales, workflows de imagen Docker, releases, star history, TOCs, badge de Lighthouse, citas automáticas, configuración de Copilot/Codex/Gemini/devcontainer, plantillas de issues y PR, catálogo de plugins, datos de demostración de citas y coautores) y las dependencias npm de pruebas. Se verificó con un build local en Docker: 52 páginas, auditoría de al-folio sin hallazgos (con LF), Prettier en verde. El README tiene la sección "Mantenimiento" con cómo actualizar contenido y tema.
+
+## Siguiente: V2
+
+Lo pendiente para V2 (backlog, revisión manual y mejoras menores) está en [v2.md](v2.md).
