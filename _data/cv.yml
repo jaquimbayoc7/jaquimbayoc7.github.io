@@ -1,4 +1,4 @@
-# CV en formato RenderCV (https://docs.rendercv.com). Fuente: CV de diciembre de 2026 y la sección "Decisiones" de spec/SPEC.md.
+# CV en formato RenderCV (https://docs.rendercv.com). Fuente: CV de diciembre de 2026, actualizado con el CV de enero de 2027, y la sección "Decisiones" de spec/SPEC.md.
 # No agregar teléfono ni dirección personal (campos phone y location del encabezado).
 # Tampoco el correo: la página CV lo mostraría en texto plano, sin la protección contra bots (protect_email).
 # Las secciones "Experiencia" y "Educación" reciben el formato de experiencia y educación gracias al override
@@ -29,7 +29,7 @@ cv:
           científico de datos y líder técnico de Business Intelligence, con proyectos de machine learning, NLP y analítica avanzada
           para los sectores financiero, retail, asegurador y piscícola. Dominio técnico en Python, R, TensorFlow, Scikit-learn y
           servicios en la nube (AWS, Azure, Google Cloud), con integración de CRISP-DM y Scrum en el diseño curricular. Perfil
-          investigador con publicaciones en PLoS ONE e IEEE.
+          investigador con publicaciones en PLoS ONE, IEEE y Springer.
 
     Experiencia:
       - company: Universidad Central
@@ -57,7 +57,7 @@ cv:
         location: Neiva, Colombia
         start_date: 2024-04
         end_date: 2024-08
-        summary: Lideré la construcción de los nueve documentos ante el Ministerio de Educación Nacional para la creación de los programas de Especialización en Big Data y Analítica de Datos e Ingeniería de Software (híbrido).
+        summary: Lideré la construcción de los documentos maestros (nueve condiciones de calidad) ante el Ministerio de Educación Nacional para la creación de los programas de Especialización en Big Data y Analítica de Datos e Ingeniería de Software (híbrido).
         highlights:
           - Planificación, organización y supervisión de los programas académicos de especialización, asegurando el cumplimiento de los estándares de calidad institucional y las normativas vigentes.
           - Coordinación y acompañamiento al cuerpo docente, facilitando la comunicación y el desarrollo de actividades académicas y administrativas.
@@ -68,10 +68,12 @@ cv:
         location: Neiva, Colombia
         start_date: 2020
         end_date: 2026-08
-        summary: Dos veces mejor docente, en 2020 y 2021, por la labor desarrollada con los estudiantes.
+        summary: Docencia, investigación aplicada y desarrollo curricular en pregrado y especialización. Reconocido como mejor docente investigador (2020) y mejor docente (2021).
         highlights:
-          - Docente de tiempo completo en el programa de pregrado en Ingeniería de Sistemas, con asignaturas de programación web, minería de datos, inteligencia artificial y aplicaciones con IA, entre otras.
+          - Docente del pregrado de Ingeniería de Sistemas, de tiempo completo desde agosto de 2022, con asignaturas de programación web, minería de datos, inteligencia artificial y aplicaciones con IA, entre otras.
           - Docente en la Especialización en Hidroinformática (análisis y procesamiento de datos) y en la Especialización en Big Data y Analítica de Datos (Arquitecturas de Datos Masivos).
+          - "Diseño curricular: elaboración de contenidos para la virtualización de asignaturas como Ciencias de Datos, ETL y Modelado de Datos, Soluciones de Business Intelligence y Arquitectura de Computadores."
+          - Investigación en analítica educativa, predicción del logro académico y deserción, con publicaciones en IEEE y Springer.
 
       - company: Q-Vision Technologies
         position: Líder Técnico de Business Intelligence · Sector Financiero, Universitario y Seguros
@@ -118,6 +120,14 @@ cv:
           - Lideré el proyecto ganador de la Convocatoria 808 de Minciencias en alianza con la Universidad de los Andes, desarrollando soluciones de análisis de datos de impacto nacional.
           - Desarrollé un sistema de monitoreo en tiempo real con visualizaciones interactivas para el seguimiento de indicadores de desempeño operacional.
 
+      - company: Corporación Universitaria del Huila - CORHUILA
+        position: Docente catedrático, programa de Ingeniería de Sistemas
+        location: Neiva, Colombia
+        start_date: 2017
+        end_date: 2020
+        highlights:
+          - Docencia de pregrado en asignaturas como programación, lógica de programación, arquitectura de computadores y teoría general de sistemas.
+
     Educación:
       - institution: UNADE
         area: Inteligencia Artificial y Ética en Algoritmia Aplicada
@@ -130,8 +140,9 @@ cv:
         area: Computación para el Desarrollo de Aplicaciones Inteligentes
         degree: Maestría
         location: Cali, Colombia
-        start_date: 2025-08
-        end_date: present
+        date: 2025-08
+        highlights:
+          - Terminación de materias; pendiente fecha de grado.
 
       - institution: Universidad de Viña del Mar
         area: Administración de Empresas, énfasis en Gerencia de Proyectos
@@ -159,17 +170,14 @@ cv:
     Certificaciones:
       - label: Cloud y AI
         details: >-
-          Academy Accreditation - Generative AI Fundamentals (Databricks, ene. 2025 - ene. 2027); Development and Basic Concepts of
-          Cloud Computing (Huawei, dic. 2024); Google Cloud Computing Foundations, serie completa (Google, mar.-nov. 2024); AWS
+          Introduction to Model Context Protocol ([verificar](https://academy.claude.com/verify/5245e7b2e0230660dec49e7aefd32997)), Introduction to Claude Cowork
+          ([verificar](https://academy.claude.com/verify/d27f1f40071d385e3b12cf1302263ec4)) y Claude 101 ([verificar](https://academy.claude.com/verify/8ee44e42e8895ddb21fe5d18c4860ee4)) (Claude Academy, Anthropic);
+          Development and Basic Concepts of Cloud Computing (Huawei, dic. 2024); Google Cloud Computing Foundations, serie completa (Google, mar.-nov. 2024); AWS
           Academy Graduate, Cloud & ML Foundations (AWS, nov. 2022).
       - label: Data Science
         details: >-
           Artificial Intelligence & Data Fundamentals (IBM, jul.-ago. 2024); Supervised Machine Learning (DeepLearning.AI, ene.
           2024); Machine Learning Engineer (Educative, sep. 2022); Data Science Foundations Series (IBM, jul.-ago. 2021).
-      - label: Gobierno de datos
-        details: >-
-          Alation Data Governance Advocate (Alation, dic. 2023 - dic. 2026); Alation Data Steward (Alation, dic. 2023 - dic.
-          2026); Alation User Brilliance Badge (Alation, nov. 2023 - nov. 2026).
       - label: Metodologías ágiles
         details: >-
           Scrum Fundamentals Certified, SFC (SCRUMstudy, ago. 2023); Enterprise Design Thinking Co-Creator & Practitioner (IBM,
@@ -189,21 +197,109 @@ cv:
 
     Creación de programas:
       - label: Ingeniería de Software (virtual e híbrida)
-        details: jun. 2024 - ago. 2024. Elaboración de los documentos maestros de las nueve condiciones, anexos y presentación ante el MEN.
+        details: jun. 2024 - ago. 2024. Elaboración de los documentos maestros de las nueve condiciones de calidad y sus anexos, y presentación ante el MEN.
       - label: Especialización en Big Data y Analítica de Datos
-        details: jun. 2023 - ago. 2023. Elaboración de los documentos maestros de las nueve condiciones, anexos y presentación ante el MEN.
+        details: jun. 2023 - ago. 2023. Elaboración de los documentos maestros de las nueve condiciones de calidad y sus anexos, y presentación ante el MEN.
 
     Habilidades:
+      - bullet: "Gestión académica: documentos maestros y condiciones de calidad, diseño curricular, coordinación de docentes, admisión, matrícula y seguimiento académico de estudiantes."
+      - bullet: "Sistemas de información y bases de datos: desarrollo web y móvil (Node.js, React Native, PHP, Python), PostgreSQL y MongoDB, contenedores Docker y Kubernetes, con cuatro registros de software."
       - bullet: Diseño, entrenamiento y evaluación de redes neuronales y modelos de deep learning con Python y TensorFlow, aplicados a predicción, NLP y modelos de lenguaje (LLM) en problemas reales del sector productivo y educativo.
       - bullet: Desarrollo avanzado en Python y R con Pandas, Scikit-learn, TensorFlow y bibliotecas de NLP (NLTK, spaCy) para modelos predictivos y procesamiento de lenguaje natural.
       - bullet: Experiencia en AWS (S3, Lambda, Redshift, Lake Formation, SageMaker, Glue Jobs) y Azure para procesamiento de big data y pipelines de análisis de texto.
       - bullet: Creación de dashboards y visualizaciones en Power BI y Tableau para comunicar hallazgos y resultados de análisis.
       - bullet: Implementación end-to-end de modelos de ML y NLP, incluidos análisis de sentimiento y modelado de tópicos, con integración a sistemas existentes.
 
-    Publicaciones:
-      - bullet: "Zambrano AF, Giraldo LF, Quimbayo J, Medina B, Castillo E (2021). Machine learning for manually-measured water quality prediction in fish farming. PLoS ONE 16(8): e0256380. [doi:10.1371/journal.pone.0256380](https://doi.org/10.1371/journal.pone.0256380)"
-      - bullet: "Medina JD, Arias A, Triana JM, Giraldo LF, Segura-Quijano F, Gonzalez-Mancera A, et al. (2022). Open-source low-cost design of a buoy for remote water quality monitoring in fish farming. PLoS ONE 17(6): e0270202. [doi:10.1371/journal.pone.0270202](https://doi.org/10.1371/journal.pone.0270202)"
-      - bullet: "Lista completa, con artículos en IEEE (AmITIC), Springer (ICAI) y otras revistas, en [jaquimbayoc7.github.io/publications](https://jaquimbayoc7.github.io/publications/)."
+    Publicaciones 2025-2026:
+      - bullet: "Quimbayo-Castro, J. A., Llanos-Mosquera, J. M., Alarcón-López, A. H., Contreras-Rojas, E. S. (2026). Multi-Model Anomaly Detection for At-Risk Student Identification in Undergraduate Research Experience Programs. 2026 IX Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–8. [doi:10.1109/AMITIC71172.2026.11852485](https://doi.org/10.1109/AMITIC71172.2026.11852485)"
+      - bullet: "Quimbayo-Castro, J. A., García-Perdomo, E., Llanos-Mosquera, J. M., Oliveros-Duran, J. E. (2026). Statistical Modeling of Digital Literacy Outcomes in Adult Learners: Evidence from Five Training Cohorts (2020–2025). 2026 IX Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–7. [doi:10.1109/AMITIC71172.2026.11852499](https://doi.org/10.1109/AMITIC71172.2026.11852499)"
+      - bullet: "Alarcón-López, A. H., Quimbayo-Castro, J. A., Llanos-Mosquera, J. M., Barrera-Giraldo, H. C., Pérez-Olaya, J. F. (2026). Marco ETL Multi-Etapa Para la Gestión de Calidad de Datos Hidrometeorológicos en Cuencas con Riesgo de Inundación: Caso de Estudio Río Las Ceibas (Colombia). 2026 IX Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–7. [doi:10.1109/AMITIC71172.2026.11852565](https://doi.org/10.1109/AMITIC71172.2026.11852565)"
+      - bullet: "Quimbayo-Castro, J. A., Pérez-Montero, E. L. (2025). Predicting Academic Achievement: A Hybrid Machine Learning Model Enhanced by Oversampling Techniques. 2025 IEEE VIII Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–8. [doi:10.1109/AMITIC68284.2025.11214512](https://doi.org/10.1109/AMITIC68284.2025.11214512)"
+      - bullet: "García-Perdomo, E., Alarcón-López, A. H., Quimbayo-Castro, J. A., Llanos-Mosquera, J. M., Rojas Ascencio, Y. A. (2025). Data-Driven Education: E-Learning Methodologies Performance Patterns for Programming. 2025 IEEE VIII Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–7. [doi:10.1109/AMITIC68284.2025.11214615](https://doi.org/10.1109/AMITIC68284.2025.11214615)"
+      - bullet: "Quimbayo-Castro, J. A., Llanos-Mosquera, J. M., Alarcón-López, A. H., García-Perdomo, E., Aguilar-Rodriguez, W. (2025). A Hybrid Machine Learning Approach to Predict Barrier Profiles in Youth with Physical Disabilities. Applied Informatics. ICAI 2025, 102–114. [doi:10.1007/978-3-032-07175-0_7](https://doi.org/10.1007/978-3-032-07175-0_7)"
+      - bullet: "Llanos-Mosquera, J. M., Quimbayo-Castro, J. A., García-Perdomo, E., Alarcón-López, A. H. (2025). Evaluating the Efficacy of a Predictive Algorithm for Forecasting Dropout Risk in First-Year Programming. Applied Informatics. ICAI 2025, 267–282. [doi:10.1007/978-3-032-07175-0_18](https://doi.org/10.1007/978-3-032-07175-0_18)"
+      - bullet: "Llanos-Mosquera, J. M., Quimbayo-Castro, J. A., García-Perdomo, E., Alarcón-López, A. H. (2025). Effect of Early Intervention on Students in a CS1 Programming Course. Applied Informatics. ICAI 2024, Communications in Computer and Information Science, vol. 2237, 53–67. [doi:10.1007/978-3-031-75147-9_4](https://doi.org/10.1007/978-3-031-75147-9_4)"
+      - bullet: "Llanos-Mosquera, J. M., Alarcón-López, A. H., Quimbayo-Castro, J. A., García-Perdomo, E. (2025). Impact of Early Interventions on Academic Performance: A Quasi-Experimental Study in a Fundamentals of Programming Course. EDULEARN25 Proceedings, 9046–9052. [doi:10.21125/edulearn.2025.2336](https://doi.org/10.21125/edulearn.2025.2336)"
+
+    Publicaciones 2021-2024:
+      - bullet: "Quimbayo-Castro, J. A., García-Perdomo, E., Alarcón-López, A. H., Díaz-Muñoz, F., Granada-Rojas, K. D. (2024). Predicción del aprendizaje sobre el correo electrónico en la población mayor: un enfoque con aprendizaje automático. Revista Académica Creatividad e Innovación en Educación, 3(2), 42–53. [doi:10.47300/2953-3015-v3i2-06](https://doi.org/10.47300/2953-3015-v3i2-06)"
+      - bullet: "Quimbayo-Castro, J. A., García-Perdomo, E., Alarcón-López, A. H., Llanos-Mosquera, J. M., Antolinez, O. E., Soto Rincón, J. G. (2024). Factors Influencing the Continuation of Postgraduate Studies in Software Development and Data Analysis through Binary Classification. 2024 IEEE VII Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–9. [doi:10.1109/AMITIC62658.2024.10747619](https://doi.org/10.1109/AMITIC62658.2024.10747619)"
+      - bullet: "Alarcón-López, A. H., Llanos-Mosquera, J. M., Quimbayo-Castro, J. A., García-Perdomo, E., Antolinez Ramirez, I. K., Soto Rincón, D. H. (2024). LMS Effect on Programming Learning: A Data Mining Case Study. 2024 IEEE VII Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–8. [doi:10.1109/AMITIC62658.2024.10747596](https://doi.org/10.1109/AMITIC62658.2024.10747596)"
+      - bullet: "García-Perdomo, E., Llanos-Mosquera, J. M., Alarcón-López, A. H., Quimbayo-Castro, J. A., Conde García, M. H., Rodríguez Herrera, T. O. (2024). Prediction of Email Use and Management in the LGBTIQ+ Community of Neiva Using Sociodemographic Variables. 2024 IEEE VII Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–7. [doi:10.1109/AMITIC62658.2024.10747634](https://doi.org/10.1109/AMITIC62658.2024.10747634)"
+      - bullet: "Pérez-Montero, E. L., Quimbayo-Castro, J. A. (2024). Predicción del logro académico en clases espejo: análisis sociodemográfico y pedagógico con minería de datos. Revista Científica, 49(1), 79–98. [doi:10.14483/23448350.21820](https://doi.org/10.14483/23448350.21820)"
+      - bullet: "Quimbayo-Castro, J. A., García-Perdomo, E., Alarcón-López, A. H., Rodríguez, D. L., Laiton, Y. G. A. C. (2023). Exploring Older Adults' Acceptance and Use of Online Transactions: A Machine Learning-Based Analysis. 2023 VI Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–8. [doi:10.1109/AmITIC60194.2023.10366368](https://doi.org/10.1109/AmITIC60194.2023.10366368)"
+      - bullet: "Quimbayo-Castro, J. A., Duque, C. L. V., Alarcón-López, A. H., Cuellar, D. L. T., Bustos, O. L. R., Rojas, K. D. G. (2023). BiteApp: conservation, education and protection tool for the class Arachnida. 2023 VI Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–8. [doi:10.1109/AmITIC60194.2023.10366374](https://doi.org/10.1109/AmITIC60194.2023.10366374)"
+      - bullet: "Medina, J. D., Arias, A., Triana, J. M., Giraldo, L. F., Segura-Quijano, F., Gonzalez-Mancera, A., Zambrano, A. F., Quimbayo-Castro, J. A., Castillo, E. (2022). Open-source low-cost design of a buoy for remote water quality monitoring in fish farming. PLoS ONE, 17(6), e0270202. [doi:10.1371/journal.pone.0270202](https://doi.org/10.1371/journal.pone.0270202)"
+      - bullet: "García-Perdomo, E., Alarcón-López, A. H., Quimbayo-Castro, J. A., Vargas, J. S. G. (2022). Teaching techniques based on data mining and machine learning at the Mercedes Perdomo de Lievano Children's Shelter. 2022 V Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–8. [doi:10.1109/AmITIC55733.2022.9941298](https://doi.org/10.1109/AmITIC55733.2022.9941298)"
+      - bullet: "Medina Cardozo, B. H., Giraldo, L. F., Zambrano, A. F., Quimbayo-Castro, J. A., García-Perdomo, E., Alarcón-López, A. H. (2022). Multiplatform information system for monitoring and predicting physicochemical variables in the inland fish farming industry. 2022 V Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–8. [doi:10.1109/AmITIC55733.2022.9941274](https://doi.org/10.1109/AmITIC55733.2022.9941274)"
+      - bullet: "Zambrano, A. F., Giraldo, L. F., Quimbayo-Castro, J. A., Medina, B., Castillo, E. (2021). Machine learning for manually-measured water quality prediction in fish farming. PLoS ONE, 16(8), e0256380. [doi:10.1371/journal.pone.0256380](https://doi.org/10.1371/journal.pone.0256380)"
+      - bullet: "También en [jaquimbayoc7.github.io/publications](https://jaquimbayoc7.github.io/publications/), con el BibTeX de cada una."
+
+    Proyectos de investigación:
+      - label: Construcción y evaluación de un LLM para tutoría adaptativa en Python con andamiaje dinámico
+        details: Investigación, desarrollo e innovación. Febrero de 2026 - en curso.
+      - label: Modelo de ensamble para predecir barreras que afectan la calidad de vida en personas adultas con discapacidad
+        details: Investigación, desarrollo e innovación. Enero de 2025 - noviembre de 2025.
+      - label: Innovación disruptiva en la planificación docente con tecnologías emergentes
+        details: Investigación, desarrollo e innovación. Enero de 2025 - noviembre de 2025.
+      - label: Modelo de predicción del rendimiento académico para identificar estudiantes con alto riesgo de abandono en cursos de programación
+        details: Investigación y desarrollo. Enero de 2024 - noviembre de 2024.
+      - label: STEAM en fundamentos de programación con estudiantes de media técnica a través de plataforma tecnológica
+        details: Investigación y desarrollo. Enero de 2023 - noviembre de 2023.
+      - label: "Tiny Machine Learning: modelos de predicción de variables fisicoquímicas para pequeños productores del sector piscícola"
+        details: Investigación y desarrollo. Enero de 2023 - diciembre de 2023.
+      - label: "Aplicación móvil para la conservación y autocuidado de arañas y escorpiones: caso Institución Educativa Aipecito (Huila)"
+        details: Investigación, desarrollo e innovación. Enero de 2022 - diciembre de 2022.
+      - label: Método de análisis de datos para la automatización del logro académico en clases espejo como estrategia de internacionalización
+        details: Investigación y desarrollo. Enero de 2022 - diciembre de 2022.
+      - label: Diseño e implementación de una estrategia de medición de apropiación tecnológica en adulto y adulto mayor
+        details: Investigación y desarrollo, con la Agencia Cultural del Banco de la República y machine learning. Enero de 2022 - diciembre de 2022.
+      - label: Diseño metodológico y didáctico para la incorporación de TIC en el albergue infantil Mercedes Perdomo de Liévano
+        details: Extensión y responsabilidad social CTI. Marzo de 2021 - septiembre de 2021.
+      - label: Transformación educativa a través de la alfabetización digital para estudiantes de la IE Roberto Durán Alvira
+        details: Extensión y responsabilidad social CTI, en Vegalarga, zona afectada por el conflicto armado. Marzo de 2021 - noviembre de 2021.
+      - label: Monitoreo y caracterización de sistemas piscícolas para producción eficiente y sostenible de pequeños productores
+        details: Investigación, desarrollo e innovación. Abril de 2019 - diciembre de 2021.
+      - label: Desarrollo de un aplicativo web de seguimiento y deserción para estudiantes de CORHUILA (SPACOR)
+        details: Investigación, desarrollo e innovación. Febrero de 2018 - noviembre de 2018.
+      - label: Diseño de un modelo básico de gestión financiera y administrativa para microempresas comerciales de la comuna 5 de Ibagué
+        details: Investigación, desarrollo e innovación. Febrero de 2016 - noviembre de 2016.
+
+    Registros de software:
+      - label: Health Access Bridge - Backend Predictive API (Colombia, 2025)
+        details: >-
+          Con José Miguel Llanos Mosquera y Cindy Liliana Vargas Duque. API desplegada en la nube Render, con una base de datos
+          PostgreSQL y un servicio web en Python 3.11.
+      - label: UH Sistema Académico (Colombia, 2024)
+        details: >-
+          Con Álvaro Hernán Alarcón López, Cindy Liliana Vargas Duque y Edisney García Perdomo. Plataforma web de gestión académica:
+          usuarios (profesores y alumnos), materias, actividades y evaluaciones, con permisos por rol y respaldos automáticos.
+      - label: Sistema de información multiplataforma para monitorear y predecir las variables fisicoquímicas del agua en procesos piscícolas del sur del Huila (Colombia, 2022)
+        details: >-
+          Con Andrés Felipe Zambrano Jacobo, Luis Felipe Giraldo Trujillo y Brayan Herney Medina Cardozo. PHP, servicios de AWS y
+          PostgreSQL, en contenedores Docker y Kubernetes sobre AWS.
+      - label: BiteApp (Colombia, registro 280)
+        details: >-
+          Con Álvaro Hernán Alarcón López, Cindy Liliana Vargas Duque y Edisney García Perdomo. Aplicación móvil Android, publicada
+          en Google Play, con panel administrativo web (React Native, Node.js, Express.js, MongoDB y TypeScript).
+
+    Innovación en procesos empresariales:
+      - label: Aplicativo web Efficlerck, Clínica UROS S.A.S. (Colombia, 2025)
+        details: Herramienta para optimizar, centralizar y estandarizar el registro institucional de control, aprobación y contingencias de horas extras.
+      - label: Sistema de apoyo digital para la gestión de fichas técnicas, CEMINSUMOS SAS (Colombia, 2025)
+        details: Desarrollo de software para la empresa.
+      - label: Diseño de una intranet corporativa para la optimización de procesos internos, IT Management Zomac SAS (Colombia, 2024)
+        details: Desarrollo de programas y prestación de servicios en informática.
+      - label: PlanTime (Colombia, 2022)
+        details: Sector de productos y servicios de recreación, culturales, artísticos y deportivos.
+      - label: Digitalización de la empresa (Colombia, 2022)
+        details: Innovación de proceso en coautoría con el equipo de investigación.
+      - label: Administración de G Suite y migración de correos corporativos (Colombia, 2021)
+        details: Consultoría en sistemas de informática. Autor único.
+      - label: Plataforma de noticias (Colombia, 2021)
+        details: Innovación de proceso en coautoría con el equipo de investigación.
+      - label: Desarrollo web de un sistema de ventas en línea (Colombia, 2020)
+        details: Desarrollo de programas (software).
 
 # RenderCV solo aplica los archivos de diseño e idioma si se declaran aquí, en el YAML principal:
 # el workflow render-cv.yml pasa --settings, pero RenderCV no lee design/locale desde ese archivo.

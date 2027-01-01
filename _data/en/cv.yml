@@ -30,7 +30,7 @@ cv:
           data scientist and Business Intelligence technical lead, with machine learning, NLP and advanced analytics projects
           for the financial, retail, insurance and fish farming sectors. Technical expertise in Python, R, TensorFlow, Scikit-learn
           and cloud services (AWS, Azure, Google Cloud), integrating CRISP-DM and Scrum into curriculum design. Research profile
-          with publications in PLoS ONE and IEEE.
+          with publications in PLoS ONE, IEEE and Springer.
 
     Experience:
       - company: Universidad Central
@@ -58,7 +58,7 @@ cv:
         location: Neiva, Colombia
         start_date: 2024-04
         end_date: 2024-08
-        summary: Led the preparation of the nine documents submitted to the Colombian Ministry of National Education for the creation of the Specialization programs in Big Data and Data Analytics and in Software Engineering (hybrid).
+        summary: Led the preparation of the master documents (nine quality conditions) submitted to the Colombian Ministry of National Education for the creation of the Specialization programs in Big Data and Data Analytics and in Software Engineering (hybrid).
         highlights:
           - Planning, organization and supervision of the specialization programs, ensuring compliance with institutional quality standards and current regulations.
           - Coordination and support of the faculty, facilitating communication and the development of academic and administrative activities.
@@ -69,10 +69,12 @@ cv:
         location: Neiva, Colombia
         start_date: 2020
         end_date: 2026-08
-        summary: Named best professor twice, in 2020 and 2021, for the work carried out with students.
+        summary: Teaching, applied research and curriculum development in undergraduate and specialization programs. Recognized as best research professor (2020) and best professor (2021).
         highlights:
-          - Full-Time Professor in the undergraduate Systems Engineering program, with courses in web programming, data mining, artificial intelligence and AI applications, among others.
+          - Professor in the undergraduate Systems Engineering program, full-time since August 2022, with courses in web programming, data mining, artificial intelligence and AI applications, among others.
           - Professor in the Specialization in Hydroinformatics (data analysis and processing) and in the Specialization in Big Data and Data Analytics (Massive Data Architectures).
+          - "Curriculum design: content development for online versions of courses such as Data Science, ETL and Data Modeling, Business Intelligence Solutions and Computer Architecture."
+          - Research in educational analytics, academic achievement prediction and dropout, with publications in IEEE and Springer.
 
       - company: Q-Vision Technologies
         position: Business Intelligence Technical Lead · Financial, University and Insurance Sectors
@@ -119,6 +121,14 @@ cv:
           - Led the winning project of Minciencias Call 808 in partnership with Universidad de los Andes, developing data analysis solutions with national impact.
           - Developed a real-time monitoring system with interactive visualizations to track operational performance indicators.
 
+      - company: Corporación Universitaria del Huila - CORHUILA
+        position: Adjunct Professor, Systems Engineering program
+        location: Neiva, Colombia
+        start_date: 2017
+        end_date: 2020
+        highlights:
+          - Undergraduate teaching in courses such as programming, programming logic, computer architecture and general systems theory.
+
     Education:
       - institution: UNADE
         area: Artificial Intelligence and Ethics in Applied Algorithmics
@@ -131,8 +141,9 @@ cv:
         area: Computing for the Development of Intelligent Applications
         degree: Master's
         location: Cali, Colombia
-        start_date: 2025-08
-        end_date: present
+        date: 2025-08
+        highlights:
+          - Coursework completed; graduation date pending.
 
       - institution: Universidad de Viña del Mar
         area: Business Administration, emphasis in Project Management
@@ -160,17 +171,14 @@ cv:
     Certifications:
       - label: Cloud and AI
         details: >-
-          Academy Accreditation - Generative AI Fundamentals (Databricks, Jan 2025 - Jan 2027); Development and Basic Concepts of
-          Cloud Computing (Huawei, Dec 2024); Google Cloud Computing Foundations, complete series (Google, Mar-Nov 2024); AWS
+          Introduction to Model Context Protocol ([verify](https://academy.claude.com/verify/5245e7b2e0230660dec49e7aefd32997)), Introduction to Claude Cowork
+          ([verify](https://academy.claude.com/verify/d27f1f40071d385e3b12cf1302263ec4)) and Claude 101 ([verify](https://academy.claude.com/verify/8ee44e42e8895ddb21fe5d18c4860ee4)) (Claude Academy, Anthropic);
+          Development and Basic Concepts of Cloud Computing (Huawei, Dec 2024); Google Cloud Computing Foundations, complete series (Google, Mar-Nov 2024); AWS
           Academy Graduate, Cloud & ML Foundations (AWS, Nov 2022).
       - label: Data Science
         details: >-
           Artificial Intelligence & Data Fundamentals (IBM, Jul-Aug 2024); Supervised Machine Learning (DeepLearning.AI, Jan
           2024); Machine Learning Engineer (Educative, Sep 2022); Data Science Foundations Series (IBM, Jul-Aug 2021).
-      - label: Data governance
-        details: >-
-          Alation Data Governance Advocate (Alation, Dec 2023 - Dec 2026); Alation Data Steward (Alation, Dec 2023 - Dec
-          2026); Alation User Brilliance Badge (Alation, Nov 2023 - Nov 2026).
       - label: Agile methodologies
         details: >-
           Scrum Fundamentals Certified, SFC (SCRUMstudy, Aug 2023); Enterprise Design Thinking Co-Creator & Practitioner (IBM,
@@ -190,21 +198,110 @@ cv:
 
     Program Development:
       - label: Software Engineering (online and hybrid)
-        details: Jun 2024 - Aug 2024. Preparation of the master documents for the nine quality conditions, annexes and submission to the MEN.
+        details: Jun 2024 - Aug 2024. Preparation of the master documents for the nine quality conditions and their annexes, and submission to the MEN.
       - label: Specialization in Big Data and Data Analytics
-        details: Jun 2023 - Aug 2023. Preparation of the master documents for the nine quality conditions, annexes and submission to the MEN.
+        details: Jun 2023 - Aug 2023. Preparation of the master documents for the nine quality conditions and their annexes, and submission to the MEN.
 
     Technical Skills:
+      - bullet: "Academic management: master documents and quality conditions, curriculum design, faculty coordination, student admission, enrollment and academic follow-up."
+      - bullet: "Information systems and databases: web and mobile development (Node.js, React Native, PHP, Python), PostgreSQL and MongoDB, Docker and Kubernetes containers, with four software registrations."
       - bullet: Design, training and evaluation of neural networks and deep learning models with Python and TensorFlow, applied to prediction, NLP and large language models (LLMs) in real problems of the productive and education sectors.
       - bullet: Advanced development in Python and R with Pandas, Scikit-learn, TensorFlow and NLP libraries (NLTK, spaCy) for predictive models and natural language processing.
       - bullet: Experience with AWS (S3, Lambda, Redshift, Lake Formation, SageMaker, Glue Jobs) and Azure for big data processing and text analysis pipelines.
       - bullet: Creation of dashboards and visualizations in Power BI and Tableau to communicate findings and analysis results.
       - bullet: End-to-end implementation of ML and NLP models, including sentiment analysis and topic modeling, integrated with existing systems.
 
-    Selected Publications:
-      - bullet: "Zambrano AF, Giraldo LF, Quimbayo J, Medina B, Castillo E (2021). Machine learning for manually-measured water quality prediction in fish farming. PLoS ONE 16(8): e0256380. [doi:10.1371/journal.pone.0256380](https://doi.org/10.1371/journal.pone.0256380)"
-      - bullet: "Medina JD, Arias A, Triana JM, Giraldo LF, Segura-Quijano F, Gonzalez-Mancera A, et al. (2022). Open-source low-cost design of a buoy for remote water quality monitoring in fish farming. PLoS ONE 17(6): e0270202. [doi:10.1371/journal.pone.0270202](https://doi.org/10.1371/journal.pone.0270202)"
-      - bullet: "Full list, with articles in IEEE (AmITIC), Springer (ICAI) and other journals, at [jaquimbayoc7.github.io/en/publications](https://jaquimbayoc7.github.io/en/publications/)."
+    Publication List 2025-2026:
+      - bullet: "Quimbayo-Castro, J. A., Llanos-Mosquera, J. M., Alarcón-López, A. H., Contreras-Rojas, E. S. (2026). Multi-Model Anomaly Detection for At-Risk Student Identification in Undergraduate Research Experience Programs. 2026 IX Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–8. [doi:10.1109/AMITIC71172.2026.11852485](https://doi.org/10.1109/AMITIC71172.2026.11852485)"
+      - bullet: "Quimbayo-Castro, J. A., García-Perdomo, E., Llanos-Mosquera, J. M., Oliveros-Duran, J. E. (2026). Statistical Modeling of Digital Literacy Outcomes in Adult Learners: Evidence from Five Training Cohorts (2020–2025). 2026 IX Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–7. [doi:10.1109/AMITIC71172.2026.11852499](https://doi.org/10.1109/AMITIC71172.2026.11852499)"
+      - bullet: "Alarcón-López, A. H., Quimbayo-Castro, J. A., Llanos-Mosquera, J. M., Barrera-Giraldo, H. C., Pérez-Olaya, J. F. (2026). Marco ETL Multi-Etapa Para la Gestión de Calidad de Datos Hidrometeorológicos en Cuencas con Riesgo de Inundación: Caso de Estudio Río Las Ceibas (Colombia). 2026 IX Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–7. [doi:10.1109/AMITIC71172.2026.11852565](https://doi.org/10.1109/AMITIC71172.2026.11852565)"
+      - bullet: "Quimbayo-Castro, J. A., Pérez-Montero, E. L. (2025). Predicting Academic Achievement: A Hybrid Machine Learning Model Enhanced by Oversampling Techniques. 2025 IEEE VIII Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–8. [doi:10.1109/AMITIC68284.2025.11214512](https://doi.org/10.1109/AMITIC68284.2025.11214512)"
+      - bullet: "García-Perdomo, E., Alarcón-López, A. H., Quimbayo-Castro, J. A., Llanos-Mosquera, J. M., Rojas Ascencio, Y. A. (2025). Data-Driven Education: E-Learning Methodologies Performance Patterns for Programming. 2025 IEEE VIII Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–7. [doi:10.1109/AMITIC68284.2025.11214615](https://doi.org/10.1109/AMITIC68284.2025.11214615)"
+      - bullet: "Quimbayo-Castro, J. A., Llanos-Mosquera, J. M., Alarcón-López, A. H., García-Perdomo, E., Aguilar-Rodriguez, W. (2025). A Hybrid Machine Learning Approach to Predict Barrier Profiles in Youth with Physical Disabilities. Applied Informatics. ICAI 2025, 102–114. [doi:10.1007/978-3-032-07175-0_7](https://doi.org/10.1007/978-3-032-07175-0_7)"
+      - bullet: "Llanos-Mosquera, J. M., Quimbayo-Castro, J. A., García-Perdomo, E., Alarcón-López, A. H. (2025). Evaluating the Efficacy of a Predictive Algorithm for Forecasting Dropout Risk in First-Year Programming. Applied Informatics. ICAI 2025, 267–282. [doi:10.1007/978-3-032-07175-0_18](https://doi.org/10.1007/978-3-032-07175-0_18)"
+      - bullet: "Llanos-Mosquera, J. M., Quimbayo-Castro, J. A., García-Perdomo, E., Alarcón-López, A. H. (2025). Effect of Early Intervention on Students in a CS1 Programming Course. Applied Informatics. ICAI 2024, Communications in Computer and Information Science, vol. 2237, 53–67. [doi:10.1007/978-3-031-75147-9_4](https://doi.org/10.1007/978-3-031-75147-9_4)"
+      - bullet: "Llanos-Mosquera, J. M., Alarcón-López, A. H., Quimbayo-Castro, J. A., García-Perdomo, E. (2025). Impact of Early Interventions on Academic Performance: A Quasi-Experimental Study in a Fundamentals of Programming Course. EDULEARN25 Proceedings, 9046–9052. [doi:10.21125/edulearn.2025.2336](https://doi.org/10.21125/edulearn.2025.2336)"
+
+    Publication List 2021-2024:
+      - bullet: "Quimbayo-Castro, J. A., García-Perdomo, E., Alarcón-López, A. H., Díaz-Muñoz, F., Granada-Rojas, K. D. (2024). Predicción del aprendizaje sobre el correo electrónico en la población mayor: un enfoque con aprendizaje automático. Revista Académica Creatividad e Innovación en Educación, 3(2), 42–53. [doi:10.47300/2953-3015-v3i2-06](https://doi.org/10.47300/2953-3015-v3i2-06)"
+      - bullet: "Quimbayo-Castro, J. A., García-Perdomo, E., Alarcón-López, A. H., Llanos-Mosquera, J. M., Antolinez, O. E., Soto Rincón, J. G. (2024). Factors Influencing the Continuation of Postgraduate Studies in Software Development and Data Analysis through Binary Classification. 2024 IEEE VII Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–9. [doi:10.1109/AMITIC62658.2024.10747619](https://doi.org/10.1109/AMITIC62658.2024.10747619)"
+      - bullet: "Alarcón-López, A. H., Llanos-Mosquera, J. M., Quimbayo-Castro, J. A., García-Perdomo, E., Antolinez Ramirez, I. K., Soto Rincón, D. H. (2024). LMS Effect on Programming Learning: A Data Mining Case Study. 2024 IEEE VII Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–8. [doi:10.1109/AMITIC62658.2024.10747596](https://doi.org/10.1109/AMITIC62658.2024.10747596)"
+      - bullet: "García-Perdomo, E., Llanos-Mosquera, J. M., Alarcón-López, A. H., Quimbayo-Castro, J. A., Conde García, M. H., Rodríguez Herrera, T. O. (2024). Prediction of Email Use and Management in the LGBTIQ+ Community of Neiva Using Sociodemographic Variables. 2024 IEEE VII Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–7. [doi:10.1109/AMITIC62658.2024.10747634](https://doi.org/10.1109/AMITIC62658.2024.10747634)"
+      - bullet: "Pérez-Montero, E. L., Quimbayo-Castro, J. A. (2024). Predicción del logro académico en clases espejo: análisis sociodemográfico y pedagógico con minería de datos. Revista Científica, 49(1), 79–98. [doi:10.14483/23448350.21820](https://doi.org/10.14483/23448350.21820)"
+      - bullet: "Quimbayo-Castro, J. A., García-Perdomo, E., Alarcón-López, A. H., Rodríguez, D. L., Laiton, Y. G. A. C. (2023). Exploring Older Adults' Acceptance and Use of Online Transactions: A Machine Learning-Based Analysis. 2023 VI Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–8. [doi:10.1109/AmITIC60194.2023.10366368](https://doi.org/10.1109/AmITIC60194.2023.10366368)"
+      - bullet: "Quimbayo-Castro, J. A., Duque, C. L. V., Alarcón-López, A. H., Cuellar, D. L. T., Bustos, O. L. R., Rojas, K. D. G. (2023). BiteApp: conservation, education and protection tool for the class Arachnida. 2023 VI Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–8. [doi:10.1109/AmITIC60194.2023.10366374](https://doi.org/10.1109/AmITIC60194.2023.10366374)"
+      - bullet: "Medina, J. D., Arias, A., Triana, J. M., Giraldo, L. F., Segura-Quijano, F., Gonzalez-Mancera, A., Zambrano, A. F., Quimbayo-Castro, J. A., Castillo, E. (2022). Open-source low-cost design of a buoy for remote water quality monitoring in fish farming. PLoS ONE, 17(6), e0270202. [doi:10.1371/journal.pone.0270202](https://doi.org/10.1371/journal.pone.0270202)"
+      - bullet: "García-Perdomo, E., Alarcón-López, A. H., Quimbayo-Castro, J. A., Vargas, J. S. G. (2022). Teaching techniques based on data mining and machine learning at the Mercedes Perdomo de Lievano Children's Shelter. 2022 V Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–8. [doi:10.1109/AmITIC55733.2022.9941298](https://doi.org/10.1109/AmITIC55733.2022.9941298)"
+      - bullet: "Medina Cardozo, B. H., Giraldo, L. F., Zambrano, A. F., Quimbayo-Castro, J. A., García-Perdomo, E., Alarcón-López, A. H. (2022). Multiplatform information system for monitoring and predicting physicochemical variables in the inland fish farming industry. 2022 V Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (AmITIC), 1–8. [doi:10.1109/AmITIC55733.2022.9941274](https://doi.org/10.1109/AmITIC55733.2022.9941274)"
+      - bullet: "Zambrano, A. F., Giraldo, L. F., Quimbayo-Castro, J. A., Medina, B., Castillo, E. (2021). Machine learning for manually-measured water quality prediction in fish farming. PLoS ONE, 16(8), e0256380. [doi:10.1371/journal.pone.0256380](https://doi.org/10.1371/journal.pone.0256380)"
+      - bullet: "Also at [jaquimbayoc7.github.io/en/publications](https://jaquimbayoc7.github.io/en/publications/), with the BibTeX for each one."
+
+    Research Projects:
+      - label: Building and evaluating an LLM for adaptive Python tutoring with dynamic scaffolding
+        details: Research, development and innovation. February 2026 - ongoing.
+      - label: Ensemble model to predict barriers affecting quality of life in adults with disabilities
+        details: Research, development and innovation. January 2025 - November 2025.
+      - label: Disruptive innovation in teaching planning with emerging technologies
+        details: Research, development and innovation. January 2025 - November 2025.
+      - label: Academic performance prediction model to identify students at high risk of dropping out of programming courses
+        details: Research and development. January 2024 - November 2024.
+      - label: STEAM in programming fundamentals with technical high school students through a technology platform
+        details: Research and development. January 2023 - November 2023.
+      - label: "Tiny Machine Learning: prediction models of physicochemical variables for small-scale fish farmers"
+        details: Research and development. January 2023 - December 2023.
+      - label: "Mobile app for the conservation of and self-care around spiders and scorpions: the case of Institución Educativa Aipecito (Huila)"
+        details: Research, development and innovation. January 2022 - December 2022.
+      - label: Data analysis method to automate the measurement of academic achievement in mirror classes as an internationalization strategy
+        details: Research and development. January 2022 - December 2022.
+      - label: Design and implementation of a strategy to measure technology adoption in adults and older adults
+        details: Research and development, with the Cultural Agency of Banco de la República and machine learning. January 2022 - December 2022.
+      - label: Methodological and didactic design for incorporating ICT at the Mercedes Perdomo de Liévano children's shelter
+        details: Outreach and social responsibility in STI. March 2021 - September 2021.
+      - label: Educational transformation through digital literacy for students of IE Roberto Durán Alvira
+        details: Outreach and social responsibility in STI, in Vegalarga, an area affected by the armed conflict. March 2021 - November 2021.
+      - label: Monitoring and characterization of fish farming systems for efficient and sustainable production by small-scale farmers
+        details: Research, development and innovation. April 2019 - December 2021.
+      - label: Development of a web application for tracking student retention and dropout at CORHUILA (SPACOR)
+        details: Research, development and innovation. February 2018 - November 2018.
+      - label: Design of a basic financial and administrative management model for small retail businesses in district 5 of Ibagué
+        details: Research, development and innovation. February 2016 - November 2016.
+
+    Software Registrations:
+      - label: Health Access Bridge - Backend Predictive API (Colombia, 2025)
+        details: >-
+          With José Miguel Llanos Mosquera and Cindy Liliana Vargas Duque. API deployed on the Render cloud, with a PostgreSQL
+          database and a Python 3.11 web service.
+      - label: UH Sistema Académico (Colombia, 2024)
+        details: >-
+          With Álvaro Hernán Alarcón López, Cindy Liliana Vargas Duque and Edisney García Perdomo. Web platform for academic
+          management: users (professors and students), courses, activities and assessments, with role-based permissions and
+          automatic backups.
+      - label: Multiplatform information system to monitor and predict physicochemical water variables in fish farming processes in southern Huila (Colombia, 2022)
+        details: >-
+          With Andrés Felipe Zambrano Jacobo, Luis Felipe Giraldo Trujillo and Brayan Herney Medina Cardozo. PHP, AWS services and
+          PostgreSQL, in Docker and Kubernetes containers on AWS.
+      - label: BiteApp (Colombia, registration 280)
+        details: >-
+          With Álvaro Hernán Alarcón López, Cindy Liliana Vargas Duque and Edisney García Perdomo. Android mobile app, published on
+          Google Play, with a web admin panel (React Native, Node.js, Express.js, MongoDB and TypeScript).
+
+    Business Process Innovation:
+      - label: Efficlerck web application, Clínica UROS S.A.S. (Colombia, 2025)
+        details: Tool to optimize, centralize and standardize the institutional record of overtime control, approval and contingencies.
+      - label: Digital support system for managing technical data sheets, CEMINSUMOS SAS (Colombia, 2025)
+        details: Software development for the company.
+      - label: Design of a corporate intranet to optimize internal processes, IT Management Zomac SAS (Colombia, 2024)
+        details: Software development and IT services.
+      - label: PlanTime (Colombia, 2022)
+        details: Recreation, cultural, artistic and sports products and services sector.
+      - label: Company digitalization (Colombia, 2022)
+        details: Process innovation co-authored with the research team.
+      - label: G Suite administration and corporate email migration (Colombia, 2021)
+        details: IT systems consulting. Sole author.
+      - label: News platform (Colombia, 2021)
+        details: Process innovation co-authored with the research team.
+      - label: Web development of an online sales system (Colombia, 2020)
+        details: Software development.
 
 # RenderCV only applies the design and locale files when they are declared here, in the main YAML.
 # The workflow render-cv.yml renders this file with assets/rendercv/settings_en.yaml (English PDF name).

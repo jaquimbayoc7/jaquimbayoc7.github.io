@@ -203,3 +203,15 @@ No hay código propio que probar con pruebas unitarias. La verificación es:
 12. **Dos secciones nuevas en el menú** (pedido del usuario, 2026-12-21). El menú pasa a 8 secciones: Sobre mí, Publicaciones, Proyectos, **En curso**, **Experiencia**, Docencia, Repositorios, CV.
     - **En curso** (`/en-curso/`): CasBer AI, Califica AI, Conteo Niñez y AI Virtual Influencers, con la descripción que dio el usuario, más el proyecto del LLM para tutoría adaptativa (en curso según el CV). Sin fechas ni enlaces mientras el usuario no los dé. Mencionar CasBer AI como proyecto es contenido pedido por el usuario; la regla de no mezclar este proyecto con CasberAI se refiere al código y los repositorios, que siguen separados.
     - **Experiencia** (`/experiencia/`): experiencia profesional en la industria con el texto que entregó el usuario (Q-Vision, UTEL, VidralCORD y CORHUILA como científico de datos). Ese texto reemplaza al del CV en PDF para esos cargos: agrega VidralCORD (febrero de 2018 – febrero de 2020) y el reconocimiento "Mejor Profesional BI 2023" (Q-Vision), y cambia cargos y cifras de Q-Vision y UTEL. `_data/cv.yml` se actualizó igual, para que la página y el CV digan lo mismo.
+
+## Decisiones (tercera ronda, 2027-01-01)
+
+13. **Publicaciones de 2026.** Se agregan las tres ponencias de AmITIC 2026 (IEEE) con los datos de Crossref por DOI (`10.1109/AMITIC71172.2026.11852485`, `…11852499`, `…11852565`).
+14. **CV de enero de 2027** (versión entregada para UCompensar). Se fusiona con el CV del sitio; no lo reemplaza:
+    - Se conservan las decisiones 9 y 12: cargos de la Universidad Central y la CUN, TOEFL **ITP** (el PDF sigue diciendo IPT), textos de industria, VidralCORD y "Mejor Profesional BI 2023".
+    - Se mantiene el titular de docencia e IA; el PDF nuevo pone por delante la gestión académica, pero el usuario eligió el actual.
+    - Se agregan: el cargo de docente catedrático en CORHUILA (2017–2020); el resumen y dos viñetas nuevas de "Docente e Investigador" (diseño curricular e investigación); la maestría de Univalle como materias terminadas en agosto de 2025, pendiente fecha de grado (esto corrige la noticia de agosto de 2025 y la bio, que decían que la estaba empezando o cursando); dos habilidades (gestión académica, sistemas de información); las certificaciones de Claude Academy con su enlace de verificación; y las secciones Proyectos de investigación (14), Registros de software (4) e Innovación en procesos empresariales (8).
+    - Se quitan las certificaciones de Alation (vencidas en diciembre de 2026) y la de Databricks (vence en enero de 2027).
+    - Las publicaciones del CV salen de `_bibliography/papers.bib` (datos de Crossref, decisión 8), en dos secciones por años: RenderCV no parte una sección de texto entre páginas, y una sola sección de 20 publicaciones se cortaba en el PDF.
+    - No se agregó la sección "Permanencia y relacionamiento con colegios y empresas".
+15. **Override del CV.** `_includes/cv/render.liquid` aplica `markdownify` al campo `details` de las entradas label/details, para que los enlaces funcionen en la página web. Registrado en `.al-folio-overrides.yml`.

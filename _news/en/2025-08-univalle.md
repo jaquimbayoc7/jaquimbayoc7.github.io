@@ -7,4 +7,4 @@ lang: en
 permalink: /news/2025-08-univalle/
 ---
 
-I began the Master's in Computing for the Development of Intelligent Applications at Universidad del Valle.
+I completed the coursework for the Master's in Computing for the Development of Intelligent Applications at Universidad del Valle; the graduation date is pending.

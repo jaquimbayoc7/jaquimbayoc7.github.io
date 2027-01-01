@@ -3,6 +3,7 @@
   Cambios: textos fijos desde _data/cv_labels.yml según site.active_lang (jekyll-polyglot; en /en/,
   el CV en inglés se toma de site.data.en.cv),
   secciones "Experiencia"/"Educación" reconocidas.
+  Entradas label/details: details pasa por markdownify, para los enlaces (aprobado el 2027-01-01).
   Al actualizar al_folio_cv, volver a copiar la plantilla del gem y reponer estos cambios.
 {% endcomment %}
 {% comment %}
@@ -212,7 +213,7 @@
                     </ul>
                   {% elsif entry.label %}
                     <div class="card-text font-weight-light">
-                      <strong>{{ entry.label }}:</strong> {{ entry.details }}
+                      <strong>{{ entry.label }}:</strong> {{ entry.details | markdownify | remove: '<p>' | remove: '</p>' }}
                     </div>
                   {% endif %}
                 {% endfor %}
